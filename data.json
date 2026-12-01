@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-01",
   "months": [
     "Jan 2026",
     "Feb 2026",
@@ -11,11 +11,9 @@
     "Aug 2026",
     "Sep 2026",
     "Oct 2026",
-    "Nov 2026*"
+    "Nov 2026"
   ],
-  "partial_months": [
-    "Nov 2026*"
-  ],
+  "partial_months": [],
   "overview": {
     "mau_app": [
       1394597,
@@ -106,7 +104,7 @@
       384854,
       303864,
       273300,
-      238325
+      246871
     ],
     "new_login_mau": [
       120641,
@@ -119,7 +117,7 @@
       258733,
       210713,
       206586,
-      176248
+      182533
     ],
     "avg_new_dau": [
       8427,
@@ -132,7 +130,7 @@
       12415,
       10129,
       8816,
-      8218
+      8229
     ],
     "returning_mau": [
       1133357,
@@ -145,7 +143,7 @@
       1233025,
       1238326,
       1193915,
-      469575
+      461029
     ],
     "pct_new": [
       0.1873,
@@ -158,7 +156,7 @@
       0.2379,
       0.197,
       0.1863,
-      0.3367
+      0.3487
     ],
     "login_rate": [
       0.7388,
@@ -184,7 +182,7 @@
       0.6723,
       0.6934,
       0.7559,
-      0.7395
+      0.7394
     ],
     "pct_app_ct": [
       0.2228,
@@ -212,7 +210,7 @@
       186731,
       154494,
       147933,
-      121677
+      125747
     ],
     "organic": [
       55700,
@@ -225,7 +223,7 @@
       55566,
       49218,
       56075,
-      45737
+      47206
     ],
     "growth": [
       54439,
@@ -238,7 +236,7 @@
       127683,
       88248,
       61770,
-      66123
+      68975
     ],
     "other": [
       8511,
@@ -251,7 +249,7 @@
       14874,
       11904,
       7522,
-      4788
+      4943
     ],
     "direct_daily": [
       4600,
@@ -264,7 +262,7 @@
       6024,
       5150,
       4772,
-      4196
+      4192
     ],
     "organic_daily": [
       1797,
@@ -277,7 +275,7 @@
       1792,
       1641,
       1809,
-      1577
+      1574
     ],
     "growth_daily": [
       1756,
@@ -290,7 +288,7 @@
       4119,
       2942,
       1993,
-      2280
+      2299
     ],
     "other_daily": [
       275,
@@ -316,7 +314,7 @@
       0.3318,
       0.2904,
       0.226,
-      0.2774
+      0.2794
     ]
   },
   "activation": {
@@ -331,7 +329,7 @@
       110403,
       77830,
       79898,
-      63701
+      66159
     ],
     "lead_total": [
       66422,
@@ -344,7 +342,7 @@
       101658,
       78636,
       73256,
-      59692
+      61988
     ],
     "save_total": [
       18009,
@@ -357,7 +355,7 @@
       36349,
       24035,
       22847,
-      21791
+      22721
     ],
     "adview_rate": [
       0.299,
@@ -370,7 +368,7 @@
       0.2869,
       0.2561,
       0.2923,
-      0.2673
+      0.268
     ],
     "lead_rate": [
       0.2543,
@@ -383,7 +381,7 @@
       0.2641,
       0.2588,
       0.268,
-      0.2505
+      0.2511
     ],
     "save_rate": [
       0.0689,
@@ -396,7 +394,7 @@
       0.0944,
       0.0791,
       0.0836,
-      0.0914
+      0.092
     ],
     "adview_daily": [
       2520,
@@ -409,7 +407,7 @@
       3561,
       2594,
       2577,
-      2197
+      2205
     ],
     "lead_daily": [
       2143,
@@ -422,7 +420,7 @@
       3279,
       2621,
       2363,
-      2058
+      2066
     ],
     "save_daily": [
       581,
@@ -435,7 +433,7 @@
       1173,
       801,
       737,
-      751
+      757
     ],
     "direct_adview": [
       43962,
@@ -448,7 +446,7 @@
       62890,
       52898,
       46804,
-      33606
+      34811
     ],
     "organic_adview": [
       16446,
@@ -461,7 +459,7 @@
       15307,
       6604,
       14251,
-      11479
+      11835
     ],
     "growth_adview": [
       15369,
@@ -474,7 +472,7 @@
       28181,
       16435,
       17315,
-      17987
+      18850
     ],
     "direct_lead": [
       35891,
@@ -487,7 +485,7 @@
       55900,
       51284,
       41871,
-      30638
+      31739
     ],
     "organic_lead": [
       14556,
@@ -500,7 +498,7 @@
       14473,
       6514,
       13587,
-      11356
+      11724
     ],
     "growth_lead": [
       13406,
@@ -513,7 +511,7 @@
       27093,
       18816,
       16198,
-      17003
+      17804
     ],
     "direct_save": [
       9805,
@@ -526,7 +524,7 @@
       21447,
       16023,
       12898,
-      11113
+      11537
     ],
     "organic_save": [
       3720,
@@ -539,7 +537,7 @@
       4239,
       1876,
       3949,
-      3613
+      3750
     ],
     "growth_save": [
       3626,
@@ -552,7 +550,7 @@
       8915,
       5231,
       5059,
-      6413
+      6757
     ],
     "direct_adview_daily": [
       1418,
@@ -565,7 +563,7 @@
       2029,
       1763,
       1510,
-      1159
+      1160
     ],
     "organic_adview_daily": [
       531,
@@ -578,7 +576,7 @@
       494,
       220,
       460,
-      396
+      394
     ],
     "growth_adview_daily": [
       496,
@@ -591,7 +589,7 @@
       909,
       548,
       559,
-      620
+      628
     ],
     "direct_lead_daily": [
       1158,
@@ -604,7 +602,7 @@
       1803,
       1709,
       1351,
-      1056
+      1058
     ],
     "organic_lead_daily": [
       470,
@@ -617,7 +615,7 @@
       467,
       217,
       438,
-      392
+      391
     ],
     "growth_lead_daily": [
       432,
@@ -630,7 +628,7 @@
       874,
       627,
       523,
-      586
+      593
     ],
     "direct_save_daily": [
       316,
@@ -643,7 +641,7 @@
       692,
       534,
       416,
-      383
+      385
     ],
     "organic_save_daily": [
       120,
@@ -669,7 +667,7 @@
       288,
       174,
       163,
-      221
+      225
     ]
   },
   "retention": {
@@ -684,7 +682,7 @@
       0.3751162610481435,
       0.37731201590077756,
       0.39418324528405707,
-      0.3995090491047383
+      0.39990616513727195
     ],
     "total_d7": [
       0.35492271709913975,
@@ -697,7 +695,7 @@
       0.291682206972539,
       0.2993924045815242,
       0.31374220218910925,
-      0.3172116950968179
+      0.3177700723317528
     ],
     "total_m1": [
       0.6465864595995485,
@@ -708,8 +706,8 @@
       0.5790749388377998,
       0.5704944116353377,
       0.5401992691496983,
-      0.5508531952176837,
-      0.4818883079216764,
+      0.5509287601230877,
+      0.4876628523860507,
       null
     ],
     "app_d1": [
@@ -723,7 +721,7 @@
       0.4895218699632736,
       0.49150440019333985,
       0.49662387010866915,
-      0.4920600717605311
+      0.49215057324632416
     ],
     "app_d7": [
       0.42813019183649076,
@@ -736,7 +734,7 @@
       0.40035939427325706,
       0.40566086030736637,
       0.4102078433068605,
-      0.40683853349656507
+      0.4072581325941701
     ],
     "app_m1": [
       0.7696506902527939,
@@ -747,8 +745,8 @@
       0.7606478959271039,
       0.7528037910020654,
       0.7386634933071187,
-      0.7425577066457292,
-      0.6385464457252172,
+      0.7426402260297617,
+      0.6437887068199365,
       null
     ],
     "web_d1": [
@@ -762,7 +760,7 @@
       0.20673784816911725,
       0.20276678530902684,
       0.22338359710367753,
-      0.23226688155658815
+      0.23234562957410904
     ],
     "web_d7": [
       0.19592032361716033,
@@ -775,7 +773,7 @@
       0.13173469664176232,
       0.1369590494658758,
       0.15290466734767666,
-      0.15765756272866044
+      0.15832712030529258
     ],
     "web_m1": [
       0.37929808097308404,
@@ -786,8 +784,8 @@
       0.2880591998844145,
       0.2810083537312641,
       0.24810615069355998,
-      0.25782920452002633,
-      0.2226687571694707,
+      0.2578941393726172,
+      0.22819871486499374,
       null
     ],
     "nurr_d1": [
@@ -801,7 +799,7 @@
       0.33301721338096785,
       0.3450354797362475,
       0.36454350255897405,
-      0.3638371506582494
+      0.3640406820622986
     ],
     "nurr_d7": [
       0.15441317177345898,
@@ -814,7 +812,7 @@
       0.1229775901266645,
       0.13606511886041994,
       0.1493286369786458,
-      0.15043987782095558
+      0.14989214110481347
     ],
     "nurr_m1": [
       0.32485092963266304,
@@ -840,7 +838,7 @@
       0.3482232741448369,
       0.3551483562722263,
       0.35054860802391585,
-      0.3494841687311229
+      0.3494103628220405
     ],
     "direct_d7": [
       0.14778280225751042,
@@ -853,7 +851,7 @@
       0.12860646432625786,
       0.14054347531015013,
       0.1443647679610337,
-      0.1446630416167152
+      0.1438694876370125
     ],
     "direct_m1": [
       0.3377431906614786,
@@ -879,7 +877,7 @@
       0.37567937227801174,
       0.38081783818869075,
       0.3941959848936593,
-      0.3935426982296683
+      0.39320462645123205
     ],
     "organic_d7": [
       0.17707360861759425,
@@ -892,7 +890,7 @@
       0.14867005003059425,
       0.15898591119086708,
       0.16493738819320214,
-      0.1664293491917246
+      0.16631787937325607
     ],
     "organic_m1": [
       0.3166786355475763,
@@ -918,7 +916,7 @@
       0.289725395870916,
       0.3089940799689441,
       0.3656803893013178,
-      0.3601393381438169
+      0.36063748568520165
     ],
     "growth_d7": [
       0.14888714028776978,
@@ -931,7 +929,7 @@
       0.10525556223692123,
       0.12127571816770186,
       0.14749760238695697,
-      0.1475362766967776
+      0.14719086980237486
     ],
     "growth_m1": [
       0.32485092963266304,
@@ -959,7 +957,7 @@
       127683,
       88248,
       61770,
-      66123
+      68975
     ],
     "avg_new_dau": [
       1756,
@@ -972,7 +970,7 @@
       4119,
       2942,
       1993,
-      2280
+      2299
     ],
     "adview_activated": [
       15369,
@@ -985,7 +983,7 @@
       28181,
       16435,
       17315,
-      17987
+      18850
     ],
     "lead_activated": [
       13406,
@@ -998,7 +996,7 @@
       27093,
       18816,
       16198,
-      17003
+      17804
     ],
     "adview_rate": [
       0.2823,
@@ -1011,7 +1009,7 @@
       0.2207,
       0.1862,
       0.2803,
-      0.272
+      0.2733
     ],
     "lead_rate": [
       0.2463,
@@ -1024,7 +1022,7 @@
       0.2122,
       0.2132,
       0.2622,
-      0.2571
+      0.2581
     ],
     "adview_daily": [
       496,
@@ -1037,7 +1035,7 @@
       909,
       548,
       559,
-      620
+      628
     ],
     "lead_daily": [
       432,
@@ -1050,7 +1048,7 @@
       874,
       627,
       523,
-      586
+      593
     ],
     "nurr_d1": [
       0.36325314748201437,
@@ -1063,7 +1061,7 @@
       0.289725395870916,
       0.3089940799689441,
       0.3656803893013178,
-      0.3601393381438169
+      0.36063748568520165
     ],
     "nurr_d7": [
       0.14888714028776978,
@@ -1076,7 +1074,7 @@
       0.10525556223692123,
       0.12127571816770186,
       0.14749760238695697,
-      0.1475362766967776
+      0.14719086980237486
     ],
     "nurr_m1": [
       0.32485092963266304,
@@ -1124,7 +1122,7 @@
       0.3318,
       0.2904,
       0.226,
-      0.2774
+      0.2794
     ],
     "retained_d1": [
       19775,
@@ -1137,7 +1135,7 @@
       36993,
       27268,
       22588,
-      23813
+      24875
     ],
     "retained_d7": [
       8105,
@@ -1150,7 +1148,7 @@
       13439,
       10702,
       9111,
-      9756
+      10152
     ],
     "retained_m1": [
       17685,
@@ -1243,7 +1241,7 @@
       61382,
       33399,
       17941,
-      26581
+      27517
     ],
     "job_new_users": [
       2065,
@@ -1256,7 +1254,7 @@
       46227,
       45703,
       20440,
-      28632
+      29997
     ],
     "veh_new_users": [
       266,
@@ -1269,7 +1267,7 @@
       3432,
       787,
       1383,
-      978
+      1017
     ],
     "gds_new_users": [
       1148,
@@ -1282,7 +1280,7 @@
       20654,
       3486,
       2318,
-      1315
+      1383
     ],
     "pty_activated": [
       11681,
@@ -1295,7 +1293,7 @@
       12108,
       5482,
       5177,
-      7257
+      7521
     ],
     "job_activated": [
       836,
@@ -1308,7 +1306,7 @@
       12273,
       9481,
       6249,
-      7647
+      8051
     ],
     "veh_activated": [
       117,
@@ -1321,7 +1319,7 @@
       890,
       172,
       358,
-      269
+      276
     ],
     "gds_activated": [
       381,
@@ -1334,7 +1332,7 @@
       3375,
       577,
       612,
-      308
+      326
     ]
   },
   "attribution_assist": {
@@ -1349,7 +1347,7 @@
       0.0504,
       0.0778,
       0.0368,
-      0.044
+      0.0449
     ],
     "organic_pct": [
       0.2311,
@@ -1362,7 +1360,7 @@
       0.3242,
       0.2588,
       0.1653,
-      0.2005
+      0.2011
     ]
   },
   "campaigns": [
@@ -1609,17 +1607,6 @@
       "month": "Jan 2026"
     },
     {
-      "name": "zalo",
-      "vertical": "other",
-      "new_users": 165,
-      "activated_adview": 56,
-      "activated_lead": 85,
-      "activation_rate": 0.3394,
-      "nurr_d1": 0.4121,
-      "nurr_d7": 0.1212,
-      "month": "Jan 2026"
-    },
-    {
       "name": "digital_app_activate_android_veh_mc",
       "vertical": "veh",
       "new_users": 165,
@@ -1628,6 +1615,17 @@
       "activation_rate": 0.4606,
       "nurr_d1": 0.4727,
       "nurr_d7": 0.1697,
+      "month": "Jan 2026"
+    },
+    {
+      "name": "zalo",
+      "vertical": "other",
+      "new_users": 165,
+      "activated_adview": 56,
+      "activated_lead": 85,
+      "activation_rate": 0.3394,
+      "nurr_d1": 0.4121,
+      "nurr_d7": 0.1212,
       "month": "Jan 2026"
     },
     {
@@ -2995,17 +2993,6 @@
       "month": "May 2026"
     },
     {
-      "name": "digital_job_appinstall_fb_atc_broad_kiemdinhphim_asset",
-      "vertical": "job",
-      "new_users": 192,
-      "activated_adview": 20,
-      "activated_lead": 24,
-      "activation_rate": 0.1042,
-      "nurr_d1": 0.2292,
-      "nurr_d7": 0.0521,
-      "month": "May 2026"
-    },
-    {
       "name": "digital_dau_pty_let_houses_hcm_pmax_adview_2025",
       "vertical": "pty",
       "new_users": 192,
@@ -3014,6 +3001,17 @@
       "activation_rate": 0.3281,
       "nurr_d1": 0.276,
       "nurr_d7": 0.1302,
+      "month": "May 2026"
+    },
+    {
+      "name": "digital_dau_pty_let_room_hcm_pmax_lead_2025",
+      "vertical": "pty",
+      "new_users": 192,
+      "activated_adview": 105,
+      "activated_lead": 73,
+      "activation_rate": 0.5469,
+      "nurr_d1": 0.3438,
+      "nurr_d7": 0.1562,
       "month": "May 2026"
     },
     {
@@ -3303,17 +3301,6 @@
       "month": "Jun 2026"
     },
     {
-      "name": "digital_gg_job_vnd_dau_banhang_demandgen",
-      "vertical": "job",
-      "new_users": 186,
-      "activated_adview": 64,
-      "activated_lead": 64,
-      "activation_rate": 0.3441,
-      "nurr_d1": 0.3656,
-      "nurr_d7": 0.1129,
-      "month": "Jun 2026"
-    },
-    {
       "name": "digital_elt_bl_mf_clicklink_web",
       "vertical": "gds",
       "new_users": 186,
@@ -3322,6 +3309,17 @@
       "activation_rate": 0.2957,
       "nurr_d1": 0.4355,
       "nurr_d7": 0.1989,
+      "month": "Jun 2026"
+    },
+    {
+      "name": "digital_gg_job_vnd_dau_banhang_demandgen",
+      "vertical": "job",
+      "new_users": 186,
+      "activated_adview": 64,
+      "activated_lead": 64,
+      "activation_rate": 0.3441,
+      "nurr_d1": 0.3656,
+      "nurr_d7": 0.1129,
       "month": "Jun 2026"
     },
     {
@@ -3578,17 +3576,6 @@
       "month": "Jul 2026"
     },
     {
-      "name": "digital_gg_job_vnd_dwa_banhang_pmax",
-      "vertical": "job",
-      "new_users": 562,
-      "activated_adview": 214,
-      "activated_lead": 224,
-      "activation_rate": 0.3808,
-      "nurr_d1": 0.2972,
-      "nurr_d7": 0.121,
-      "month": "Jul 2026"
-    },
-    {
       "name": "veh_appinstall_inapp_action_user_android_adview_7d",
       "vertical": "veh",
       "new_users": 562,
@@ -3597,6 +3584,17 @@
       "activation_rate": 0.3007,
       "nurr_d1": 0.3345,
       "nurr_d7": 0.1335,
+      "month": "Jul 2026"
+    },
+    {
+      "name": "digital_gg_job_vnd_dwa_banhang_pmax",
+      "vertical": "job",
+      "new_users": 562,
+      "activated_adview": 214,
+      "activated_lead": 224,
+      "activation_rate": 0.3808,
+      "nurr_d1": 0.2972,
+      "nurr_d7": 0.121,
       "month": "Jul 2026"
     },
     {
@@ -4293,17 +4291,6 @@
       "month": "Sep 2026"
     },
     {
-      "name": "digital_veh_mc_tf_web_gg_pmaxwfeed",
-      "vertical": "veh",
-      "new_users": 218,
-      "activated_adview": 60,
-      "activated_lead": 69,
-      "activation_rate": 0.2752,
-      "nurr_d1": 0.3073,
-      "nurr_d7": 0.1468,
-      "month": "Sep 2026"
-    },
-    {
       "name": "fb_growth_gds_app_android_install_app_pro_trendy_test_082326_creative_testing",
       "vertical": "gds",
       "new_users": 218,
@@ -4312,6 +4299,17 @@
       "activation_rate": 0.0642,
       "nurr_d1": 0.1927,
       "nurr_d7": 0.0505,
+      "month": "Sep 2026"
+    },
+    {
+      "name": "digital_veh_mc_tf_web_gg_pmaxwfeed",
+      "vertical": "veh",
+      "new_users": 218,
+      "activated_adview": 60,
+      "activated_lead": 69,
+      "activation_rate": 0.2752,
+      "nurr_d1": 0.3073,
+      "nurr_d7": 0.1468,
       "month": "Sep 2026"
     },
     {
@@ -13791,12 +13789,12 @@
       "lead_event": 12,
       "cpl_event": 350287,
       "lead_partial": true,
-      "lead_through": "22/11",
+      "lead_through": "23/11",
       "dau": 17,
       "save_ad_d0": 1,
       "save_ad_rate": 0.0588,
       "save_partial": true,
-      "save_through": "29/11"
+      "save_through": "30/11"
     },
     {
       "name": "asa_growth_gds_app_ios_install_search_pro_competitor_bau_090726",
@@ -13804,30 +13802,30 @@
       "channel": "APPLE",
       "vertical": "gds",
       "phase": "install",
-      "cost": 17885340,
-      "install": 382,
-      "cpi": 46820,
-      "new_user": 219,
-      "cpnu": 81668,
-      "d0": 219,
-      "d1": 27,
+      "cost": 18824687,
+      "install": 399,
+      "cpi": 47180,
+      "new_user": 229,
+      "cpnu": 82204,
+      "d0": 229,
+      "d1": 29,
       "d7": 10,
-      "d0_d1": 207,
-      "d0_d7": 167,
-      "rr_d1": 0.1304,
-      "rr_d7": 0.0599,
+      "d0_d1": 219,
+      "d0_d7": 169,
+      "rr_d1": 0.1324,
+      "rr_d7": 0.0592,
       "lead": 20,
-      "cpl": 661163,
+      "cpl": 682396,
       "lead_event": 64,
-      "cpl_event": 279458,
+      "cpl_event": 294136,
       "lead_partial": true,
-      "lead_through": "22/11",
-      "lead_cost": 13223268,
-      "dau": 219,
-      "save_ad_d0": 18,
-      "save_ad_rate": 0.0822,
+      "lead_through": "23/11",
+      "lead_cost": 13647924,
+      "dau": 229,
+      "save_ad_d0": 19,
+      "save_ad_rate": 0.083,
       "save_partial": true,
-      "save_through": "29/11"
+      "save_through": "30/11"
     },
     {
       "name": "asa_growth_gds_app_ios_install_search_pro_general_bau_082126",
@@ -13835,30 +13833,30 @@
       "channel": "APPLE",
       "vertical": "gds",
       "phase": "install",
-      "cost": 2160187,
-      "install": 329,
-      "cpi": 6566,
-      "new_user": 230,
-      "cpnu": 9392,
-      "d0": 230,
-      "d1": 56,
+      "cost": 2253904,
+      "install": 341,
+      "cpi": 6610,
+      "new_user": 241,
+      "cpnu": 9352,
+      "d0": 241,
+      "d1": 59,
       "d7": 10,
-      "d0_d1": 219,
-      "d0_d7": 174,
-      "rr_d1": 0.2557,
-      "rr_d7": 0.0575,
-      "lead": 34,
-      "cpl": 41384,
-      "lead_event": 140,
-      "cpl_event": 15430,
+      "d0_d1": 230,
+      "d0_d7": 177,
+      "rr_d1": 0.2565,
+      "rr_d7": 0.0565,
+      "lead": 35,
+      "cpl": 40333,
+      "lead_event": 153,
+      "cpl_event": 14731,
       "lead_partial": true,
-      "lead_through": "22/11",
-      "lead_cost": 1407064,
-      "dau": 230,
-      "save_ad_d0": 18,
-      "save_ad_rate": 0.0783,
+      "lead_through": "23/11",
+      "lead_cost": 1411653,
+      "dau": 241,
+      "save_ad_d0": 19,
+      "save_ad_rate": 0.0788,
       "save_partial": true,
-      "save_through": "29/11"
+      "save_through": "30/11"
     },
     {
       "name": "asa_growth_gds_app_ios_install_search_pro_general_bau_100726_broad",
@@ -13883,12 +13881,12 @@
       "lead_event": null,
       "cpl_event": null,
       "lead_partial": true,
-      "lead_through": "22/11",
+      "lead_through": "23/11",
       "dau": null,
       "save_ad_d0": null,
       "save_ad_rate": null,
       "save_partial": true,
-      "save_through": "29/11"
+      "save_through": "30/11"
     },
     {
       "name": "asa_growth_gds_app_ios_install_searchtab_pro_n/a_bau_111026",
@@ -13896,30 +13894,30 @@
       "channel": "APPLE",
       "vertical": "gds",
       "phase": "install",
-      "cost": 7937611,
-      "install": 98,
-      "cpi": 80996,
-      "new_user": 74,
-      "cpnu": 107265,
-      "d0": 74,
-      "d1": 23,
-      "d7": 4,
-      "d0_d1": 71,
-      "d0_d7": 32,
-      "rr_d1": 0.3239,
-      "rr_d7": 0.125,
-      "lead": 5,
-      "cpl": 824627,
-      "lead_event": 12,
-      "cpl_event": 661468,
+      "cost": 8488951,
+      "install": 107,
+      "cpi": 79336,
+      "new_user": 80,
+      "cpnu": 106112,
+      "d0": 80,
+      "d1": 25,
+      "d7": 6,
+      "d0_d1": 74,
+      "d0_d7": 42,
+      "rr_d1": 0.3378,
+      "rr_d7": 0.1429,
+      "lead": 7,
+      "cpl": 708387,
+      "lead_event": 19,
+      "cpl_event": 446787,
       "lead_partial": true,
-      "lead_through": "22/11",
-      "lead_cost": 4123133,
-      "dau": 68,
-      "save_ad_d0": 5,
-      "save_ad_rate": 0.0735,
+      "lead_through": "23/11",
+      "lead_cost": 4958707,
+      "dau": 74,
+      "save_ad_d0": 7,
+      "save_ad_rate": 0.0946,
       "save_partial": true,
-      "save_through": "29/11"
+      "save_through": "30/11"
     },
     {
       "name": "asa_growth_job_app_ios_install_search_pro_competitor_bau_090726",
@@ -13927,12 +13925,12 @@
       "channel": "APPLE",
       "vertical": "job",
       "phase": "install",
-      "cost": 616527,
-      "install": 13,
-      "cpi": 47425,
-      "new_user": 9,
-      "cpnu": 68503,
-      "d0": 9,
+      "cost": 666948,
+      "install": 15,
+      "cpi": 44463,
+      "new_user": 10,
+      "cpnu": 66695,
+      "d0": 10,
       "d1": 2,
       "d7": 0,
       "d0_d1": 9,
@@ -13940,17 +13938,17 @@
       "rr_d1": 0.2222,
       "rr_d7": 0.0,
       "lead": 1,
-      "cpl": 294835,
+      "cpl": 314279,
       "lead_event": 1,
-      "cpl_event": 616527,
+      "cpl_event": 666948,
       "lead_partial": true,
-      "lead_through": "22/11",
-      "lead_cost": 294835,
-      "dau": 9,
+      "lead_through": "23/11",
+      "lead_cost": 314279,
+      "dau": 10,
       "save_ad_d0": 1,
-      "save_ad_rate": 0.1111,
+      "save_ad_rate": 0.1,
       "save_partial": true,
-      "save_through": "29/11"
+      "save_through": "30/11"
     },
     {
       "name": "asa_growth_job_app_ios_install_search_pro_competitor_bau_091626_broad",
@@ -13958,30 +13956,30 @@
       "channel": "APPLE",
       "vertical": "job",
       "phase": "install",
-      "cost": 27262958,
-      "install": 1618,
-      "cpi": 16850,
-      "new_user": 1076,
-      "cpnu": 25337,
-      "d0": 1076,
-      "d1": 428,
-      "d7": 131,
-      "d0_d1": 1029,
-      "d0_d7": 905,
-      "rr_d1": 0.4159,
-      "rr_d7": 0.1448,
-      "lead": 338,
-      "cpl": 58322,
-      "lead_event": 1014,
-      "cpl_event": 26887,
+      "cost": 28727981,
+      "install": 1699,
+      "cpi": 16909,
+      "new_user": 1121,
+      "cpnu": 25627,
+      "d0": 1121,
+      "d1": 442,
+      "d7": 135,
+      "d0_d1": 1076,
+      "d0_d7": 924,
+      "rr_d1": 0.4108,
+      "rr_d7": 0.1461,
+      "lead": 344,
+      "cpl": 59658,
+      "lead_event": 1065,
+      "cpl_event": 26975,
       "lead_partial": true,
-      "lead_through": "22/11",
-      "lead_cost": 19712854,
-      "dau": 1073,
-      "save_ad_d0": 160,
-      "save_ad_rate": 0.1491,
+      "lead_through": "23/11",
+      "lead_cost": 20522522,
+      "dau": 1118,
+      "save_ad_d0": 172,
+      "save_ad_rate": 0.1538,
       "save_partial": true,
-      "save_through": "29/11"
+      "save_through": "30/11"
     },
     {
       "name": "asa_growth_job_app_ios_install_search_pro_general_bau_090326",
@@ -13989,30 +13987,30 @@
       "channel": "APPLE",
       "vertical": "job",
       "phase": "install",
-      "cost": 902130,
-      "install": 27,
-      "cpi": 33412,
-      "new_user": 23,
-      "cpnu": 39223,
-      "d0": 23,
+      "cost": 1033162,
+      "install": 32,
+      "cpi": 32286,
+      "new_user": 26,
+      "cpnu": 39737,
+      "d0": 26,
       "d1": 5,
       "d7": 2,
-      "d0_d1": 21,
+      "d0_d1": 23,
       "d0_d7": 13,
-      "rr_d1": 0.2381,
+      "rr_d1": 0.2174,
       "rr_d7": 0.1538,
       "lead": 4,
-      "cpl": 145807,
-      "lead_event": 33,
-      "cpl_event": 27337,
+      "cpl": 158322,
+      "lead_event": 34,
+      "cpl_event": 30387,
       "lead_partial": true,
-      "lead_through": "22/11",
-      "lead_cost": 583229,
-      "dau": 21,
+      "lead_through": "23/11",
+      "lead_cost": 633286,
+      "dau": 24,
       "save_ad_d0": 2,
-      "save_ad_rate": 0.0952,
+      "save_ad_rate": 0.0833,
       "save_partial": true,
-      "save_through": "29/11"
+      "save_through": "30/11"
     },
     {
       "name": "asa_growth_pty_app_ios_install_search_pro_competitor_bau_082126",
@@ -14020,30 +14018,30 @@
       "channel": "APPLE",
       "vertical": "pty",
       "phase": "install",
-      "cost": 4213891,
-      "install": 441,
-      "cpi": 9555,
-      "new_user": 289,
-      "cpnu": 14581,
-      "d0": 289,
-      "d1": 99,
-      "d7": 30,
-      "d0_d1": 279,
-      "d0_d7": 224,
-      "rr_d1": 0.3548,
-      "rr_d7": 0.1339,
-      "lead": 53,
-      "cpl": 55557,
-      "lead_event": 177,
-      "cpl_event": 23807,
+      "cost": 4415380,
+      "install": 456,
+      "cpi": 9683,
+      "new_user": 298,
+      "cpnu": 14817,
+      "d0": 298,
+      "d1": 105,
+      "d7": 31,
+      "d0_d1": 289,
+      "d0_d7": 227,
+      "rr_d1": 0.3633,
+      "rr_d7": 0.1366,
+      "lead": 54,
+      "cpl": 57403,
+      "lead_event": 182,
+      "cpl_event": 24260,
       "lead_partial": true,
-      "lead_through": "22/11",
-      "lead_cost": 2944526,
-      "dau": 289,
-      "save_ad_d0": 49,
-      "save_ad_rate": 0.1696,
+      "lead_through": "23/11",
+      "lead_cost": 3099762,
+      "dau": 298,
+      "save_ad_d0": 54,
+      "save_ad_rate": 0.1812,
       "save_partial": true,
-      "save_through": "29/11"
+      "save_through": "30/11"
     },
     {
       "name": "asa_growth_pty_app_ios_install_search_pro_competitor_bau_100726_broad",
@@ -14051,30 +14049,30 @@
       "channel": "APPLE",
       "vertical": "pty",
       "phase": "install",
-      "cost": 20547259,
-      "install": 6643,
-      "cpi": 3093,
-      "new_user": 4307,
-      "cpnu": 4771,
-      "d0": 4307,
-      "d1": 1469,
-      "d7": 390,
-      "d0_d1": 4060,
-      "d0_d7": 2603,
-      "rr_d1": 0.3618,
-      "rr_d7": 0.1498,
-      "lead": 859,
-      "cpl": 17544,
-      "lead_event": 3310,
-      "cpl_event": 6208,
+      "cost": 21337093,
+      "install": 7022,
+      "cpi": 3039,
+      "new_user": 4545,
+      "cpnu": 4695,
+      "d0": 4545,
+      "d1": 1581,
+      "d7": 420,
+      "d0_d1": 4307,
+      "d0_d7": 2812,
+      "rr_d1": 0.3671,
+      "rr_d7": 0.1494,
+      "lead": 929,
+      "cpl": 17091,
+      "lead_event": 3522,
+      "cpl_event": 6058,
       "lead_partial": true,
-      "lead_through": "22/11",
-      "lead_cost": 15070004,
-      "dau": 4286,
-      "save_ad_d0": 593,
-      "save_ad_rate": 0.1384,
+      "lead_through": "23/11",
+      "lead_cost": 15877249,
+      "dau": 4524,
+      "save_ad_d0": 637,
+      "save_ad_rate": 0.1408,
       "save_partial": true,
-      "save_through": "29/11"
+      "save_through": "30/11"
     },
     {
       "name": "asa_growth_pty_let_app_ios_install_search_pro_general_bau_082126",
@@ -14082,30 +14080,30 @@
       "channel": "APPLE",
       "vertical": "pty",
       "phase": "install",
-      "cost": 5237706,
-      "install": 447,
-      "cpi": 11717,
-      "new_user": 310,
-      "cpnu": 16896,
-      "d0": 310,
-      "d1": 89,
+      "cost": 5336905,
+      "install": 469,
+      "cpi": 11379,
+      "new_user": 318,
+      "cpnu": 16783,
+      "d0": 318,
+      "d1": 90,
       "d7": 14,
-      "d0_d1": 300,
-      "d0_d7": 240,
-      "rr_d1": 0.2967,
-      "rr_d7": 0.0583,
-      "lead": 88,
-      "cpl": 47737,
-      "lead_event": 278,
-      "cpl_event": 18841,
+      "d0_d1": 310,
+      "d0_d7": 250,
+      "rr_d1": 0.2903,
+      "rr_d7": 0.056,
+      "lead": 90,
+      "cpl": 48017,
+      "lead_event": 281,
+      "cpl_event": 18993,
       "lead_partial": true,
-      "lead_through": "22/11",
-      "lead_cost": 4200842,
-      "dau": 310,
-      "save_ad_d0": 84,
-      "save_ad_rate": 0.271,
+      "lead_through": "23/11",
+      "lead_cost": 4321522,
+      "dau": 318,
+      "save_ad_d0": 85,
+      "save_ad_rate": 0.2673,
       "save_partial": true,
-      "save_through": "29/11"
+      "save_through": "30/11"
     },
     {
       "name": "asa_growth_pty_let_app_ios_install_search_pro_general_bau_101426_house",
@@ -14130,12 +14128,12 @@
       "lead_event": null,
       "cpl_event": null,
       "lead_partial": true,
-      "lead_through": "22/11",
+      "lead_through": "23/11",
       "dau": null,
       "save_ad_d0": null,
       "save_ad_rate": null,
       "save_partial": true,
-      "save_through": "29/11"
+      "save_through": "30/11"
     },
     {
       "name": "asa_growth_pty_sell_app_ios_install_search_pro_general_bau_090726",
@@ -14143,30 +14141,30 @@
       "channel": "APPLE",
       "vertical": "pty",
       "phase": "install",
-      "cost": 406818,
-      "install": 52,
-      "cpi": 7823,
-      "new_user": 34,
-      "cpnu": 11965,
-      "d0": 34,
+      "cost": 417025,
+      "install": 54,
+      "cpi": 7723,
+      "new_user": 36,
+      "cpnu": 11584,
+      "d0": 36,
       "d1": 10,
       "d7": 3,
       "d0_d1": 34,
-      "d0_d7": 25,
+      "d0_d7": 26,
       "rr_d1": 0.2941,
-      "rr_d7": 0.12,
+      "rr_d7": 0.1154,
       "lead": 5,
-      "cpl": 60753,
+      "cpl": 65857,
       "lead_event": 14,
-      "cpl_event": 29058,
+      "cpl_event": 29788,
       "lead_partial": true,
-      "lead_through": "22/11",
-      "lead_cost": 303764,
-      "dau": 34,
-      "save_ad_d0": 6,
-      "save_ad_rate": 0.1765,
+      "lead_through": "23/11",
+      "lead_cost": 329287,
+      "dau": 36,
+      "save_ad_d0": 7,
+      "save_ad_rate": 0.1944,
       "save_partial": true,
-      "save_through": "29/11"
+      "save_through": "30/11"
     },
     {
       "name": "asa_growth_veh_app_ios_install_search_pro_competitor_bau_090726",
@@ -14174,30 +14172,30 @@
       "channel": "APPLE",
       "vertical": "veh",
       "phase": "install",
-      "cost": 840009,
-      "install": 145,
-      "cpi": 5793,
-      "new_user": 97,
-      "cpnu": 8660,
-      "d0": 97,
+      "cost": 851559,
+      "install": 149,
+      "cpi": 5715,
+      "new_user": 100,
+      "cpnu": 8516,
+      "d0": 100,
       "d1": 31,
       "d7": 11,
-      "d0_d1": 93,
-      "d0_d7": 80,
-      "rr_d1": 0.3333,
-      "rr_d7": 0.1375,
+      "d0_d1": 97,
+      "d0_d7": 81,
+      "rr_d1": 0.3196,
+      "rr_d7": 0.1358,
       "lead": 15,
-      "cpl": 45308,
+      "cpl": 45448,
       "lead_event": 36,
-      "cpl_event": 23334,
+      "cpl_event": 23654,
       "lead_partial": true,
-      "lead_through": "22/11",
-      "lead_cost": 679616,
-      "dau": 97,
+      "lead_through": "23/11",
+      "lead_cost": 681725,
+      "dau": 100,
       "save_ad_d0": 6,
-      "save_ad_rate": 0.0619,
+      "save_ad_rate": 0.06,
       "save_partial": true,
-      "save_through": "29/11"
+      "save_through": "30/11"
     },
     {
       "name": "asa_growth_veh_app_ios_install_search_pro_general_bau_090726",
@@ -14205,30 +14203,30 @@
       "channel": "APPLE",
       "vertical": "veh",
       "phase": "install",
-      "cost": 1215207,
-      "install": 107,
-      "cpi": 11357,
-      "new_user": 70,
-      "cpnu": 17360,
-      "d0": 70,
-      "d1": 19,
+      "cost": 1246005,
+      "install": 110,
+      "cpi": 11327,
+      "new_user": 71,
+      "cpnu": 17549,
+      "d0": 71,
+      "d1": 20,
       "d7": 5,
-      "d0_d1": 64,
-      "d0_d7": 49,
-      "rr_d1": 0.2969,
-      "rr_d7": 0.102,
+      "d0_d1": 70,
+      "d0_d7": 51,
+      "rr_d1": 0.2857,
+      "rr_d7": 0.098,
       "lead": 10,
-      "cpl": 82808,
+      "cpl": 87761,
       "lead_event": 46,
-      "cpl_event": 26418,
+      "cpl_event": 27087,
       "lead_partial": true,
-      "lead_through": "22/11",
-      "lead_cost": 828080,
-      "dau": 70,
+      "lead_through": "23/11",
+      "lead_cost": 877606,
+      "dau": 71,
       "save_ad_d0": 5,
-      "save_ad_rate": 0.0714,
+      "save_ad_rate": 0.0704,
       "save_partial": true,
-      "save_through": "29/11"
+      "save_through": "30/11"
     },
     {
       "name": "asa_growth_veh_app_ios_install_search_pro_general_bau_091126_broad",
@@ -14236,30 +14234,30 @@
       "channel": "APPLE",
       "vertical": "veh",
       "phase": "install",
-      "cost": 18993737,
-      "install": 460,
-      "cpi": 41291,
-      "new_user": 292,
-      "cpnu": 65047,
-      "d0": 292,
-      "d1": 94,
-      "d7": 28,
-      "d0_d1": 285,
-      "d0_d7": 222,
-      "rr_d1": 0.3298,
-      "rr_d7": 0.1261,
-      "lead": 61,
-      "cpl": 237950,
-      "lead_event": 174,
-      "cpl_event": 109159,
+      "cost": 19563421,
+      "install": 475,
+      "cpi": 41186,
+      "new_user": 303,
+      "cpnu": 64566,
+      "d0": 303,
+      "d1": 97,
+      "d7": 29,
+      "d0_d1": 292,
+      "d0_d7": 234,
+      "rr_d1": 0.3322,
+      "rr_d7": 0.1239,
+      "lead": 65,
+      "cpl": 233041,
+      "lead_event": 179,
+      "cpl_event": 109293,
       "lead_partial": true,
-      "lead_through": "22/11",
-      "lead_cost": 14514957,
-      "dau": 290,
-      "save_ad_d0": 51,
-      "save_ad_rate": 0.1759,
+      "lead_through": "23/11",
+      "lead_cost": 15147633,
+      "dau": 301,
+      "save_ad_d0": 52,
+      "save_ad_rate": 0.1728,
       "save_partial": true,
-      "save_through": "29/11"
+      "save_through": "30/11"
     },
     {
       "name": "digital_app_install_android_mobile_hcm_make_lead",
@@ -14267,30 +14265,30 @@
       "channel": "GG",
       "vertical": "gds",
       "phase": "install",
-      "cost": 19030222,
-      "install": 3633,
-      "cpi": 5238,
-      "new_user": 3929,
-      "cpnu": 4844,
-      "d0": 3929,
-      "d1": 1396,
-      "d7": 447,
-      "d0_d1": 3819,
-      "d0_d7": 3446,
-      "rr_d1": 0.3655,
-      "rr_d7": 0.1297,
-      "lead": 764,
-      "cpl": 23503,
-      "lead_event": 1438,
-      "cpl_event": 13234,
+      "cost": 19198673,
+      "install": 3712,
+      "cpi": 5172,
+      "new_user": 4013,
+      "cpnu": 4784,
+      "d0": 4013,
+      "d1": 1452,
+      "d7": 456,
+      "d0_d1": 3929,
+      "d0_d7": 3497,
+      "rr_d1": 0.3696,
+      "rr_d7": 0.1304,
+      "lead": 773,
+      "cpl": 23380,
+      "lead_event": 1452,
+      "cpl_event": 13222,
       "lead_partial": true,
-      "lead_through": "22/11",
-      "lead_cost": 17955976,
-      "dau": 3912,
-      "save_ad_d0": 371,
-      "save_ad_rate": 0.0948,
+      "lead_through": "23/11",
+      "lead_cost": 18073118,
+      "dau": 3996,
+      "save_ad_d0": 381,
+      "save_ad_rate": 0.0953,
       "save_partial": true,
-      "save_through": "29/11"
+      "save_through": "30/11"
     },
     {
       "name": "fb_growth_gds_app_ios_install_app_pro_trendy_test_090426_creative_atc",
@@ -14298,30 +14296,30 @@
       "channel": "FB",
       "vertical": "gds",
       "phase": "install",
-      "cost": 23854336,
-      "install": 1291,
-      "cpi": 18477,
-      "new_user": 886,
-      "cpnu": 26924,
-      "d0": 886,
-      "d1": 236,
-      "d7": 55,
-      "d0_d1": 846,
-      "d0_d7": 588,
-      "rr_d1": 0.279,
-      "rr_d7": 0.0935,
-      "lead": 130,
-      "cpl": 137995,
-      "lead_event": 401,
-      "cpl_event": 59487,
+      "cost": 24748478,
+      "install": 1369,
+      "cpi": 18078,
+      "new_user": 945,
+      "cpnu": 26189,
+      "d0": 945,
+      "d1": 248,
+      "d7": 58,
+      "d0_d1": 886,
+      "d0_d7": 628,
+      "rr_d1": 0.2799,
+      "rr_d7": 0.0924,
+      "lead": 138,
+      "cpl": 135599,
+      "lead_event": 426,
+      "cpl_event": 58095,
       "lead_partial": true,
-      "lead_through": "22/11",
-      "lead_cost": 17939300,
-      "dau": 886,
-      "save_ad_d0": 94,
-      "save_ad_rate": 0.1061,
+      "lead_through": "23/11",
+      "lead_cost": 18712607,
+      "dau": 945,
+      "save_ad_d0": 98,
+      "save_ad_rate": 0.1037,
       "save_partial": true,
-      "save_through": "29/11"
+      "save_through": "30/11"
     },
     {
       "name": "fb_growth_pty_app_ios_install_app_pro_b2s_bau_100926_2026theme",
@@ -14329,30 +14327,30 @@
       "channel": "FB",
       "vertical": "pty",
       "phase": "install",
-      "cost": 17813984,
-      "install": 718,
-      "cpi": 24811,
-      "new_user": 455,
-      "cpnu": 39152,
-      "d0": 455,
-      "d1": 143,
-      "d7": 34,
-      "d0_d1": 430,
-      "d0_d7": 305,
-      "rr_d1": 0.3326,
-      "rr_d7": 0.1115,
-      "lead": 85,
-      "cpl": 159223,
-      "lead_event": 331,
-      "cpl_event": 53819,
+      "cost": 18422238,
+      "install": 749,
+      "cpi": 24596,
+      "new_user": 472,
+      "cpnu": 39030,
+      "d0": 472,
+      "d1": 151,
+      "d7": 38,
+      "d0_d1": 455,
+      "d0_d7": 324,
+      "rr_d1": 0.3319,
+      "rr_d7": 0.1173,
+      "lead": 88,
+      "cpl": 159890,
+      "lead_event": 342,
+      "cpl_event": 53866,
       "lead_partial": true,
-      "lead_through": "22/11",
-      "lead_cost": 13533997,
-      "dau": 455,
-      "save_ad_d0": 70,
-      "save_ad_rate": 0.1538,
+      "lead_through": "23/11",
+      "lead_cost": 14070320,
+      "dau": 472,
+      "save_ad_d0": 71,
+      "save_ad_rate": 0.1504,
       "save_partial": true,
-      "save_through": "29/11"
+      "save_through": "30/11"
     },
     {
       "name": "gg_growth_job_app_ios_install_app_inappaction_general_bau_100126_makelead30d",
@@ -14360,30 +14358,30 @@
       "channel": "GG",
       "vertical": "job",
       "phase": "install",
-      "cost": 85970603,
-      "install": 601,
-      "cpi": 143046,
-      "new_user": 1017,
-      "cpnu": 84534,
-      "d0": 1017,
-      "d1": 306,
-      "d7": 78,
-      "d0_d1": 977,
-      "d0_d7": 636,
-      "rr_d1": 0.3132,
-      "rr_d7": 0.1226,
-      "lead": 188,
-      "cpl": 336302,
-      "lead_event": 595,
-      "cpl_event": 144488,
+      "cost": 88983090,
+      "install": 635,
+      "cpi": 140131,
+      "new_user": 1083,
+      "cpnu": 82164,
+      "d0": 1083,
+      "d1": 320,
+      "d7": 82,
+      "d0_d1": 1017,
+      "d0_d7": 679,
+      "rr_d1": 0.3147,
+      "rr_d7": 0.1208,
+      "lead": 201,
+      "cpl": 330378,
+      "lead_event": 614,
+      "cpl_event": 144924,
       "lead_partial": true,
-      "lead_through": "22/11",
-      "lead_cost": 63224836,
-      "dau": 1017,
-      "save_ad_d0": 112,
-      "save_ad_rate": 0.1101,
+      "lead_through": "23/11",
+      "lead_cost": 66406007,
+      "dau": 1083,
+      "save_ad_d0": 121,
+      "save_ad_rate": 0.1117,
       "save_partial": true,
-      "save_through": "29/11"
+      "save_through": "30/11"
     },
     {
       "name": "gg_growth_pty_app_android_install_app_maxinstall_b2s_bau_080626_targeting",
@@ -14391,30 +14389,30 @@
       "channel": "GG",
       "vertical": "pty",
       "phase": "install",
-      "cost": 49365021,
-      "install": 14746,
-      "cpi": 3348,
-      "new_user": 14807,
-      "cpnu": 3334,
-      "d0": 14807,
-      "d1": 4923,
-      "d7": 1690,
-      "d0_d1": 14405,
-      "d0_d7": 11789,
-      "rr_d1": 0.3418,
-      "rr_d7": 0.1434,
-      "lead": 3069,
-      "cpl": 11181,
-      "lead_event": 8425,
-      "cpl_event": 5859,
+      "cost": 51373410,
+      "install": 15188,
+      "cpi": 3382,
+      "new_user": 15235,
+      "cpnu": 3372,
+      "d0": 15235,
+      "d1": 5047,
+      "d7": 1747,
+      "d0_d1": 14807,
+      "d0_d7": 12234,
+      "rr_d1": 0.3409,
+      "rr_d7": 0.1428,
+      "lead": 3179,
+      "cpl": 11434,
+      "lead_event": 8624,
+      "cpl_event": 5957,
       "lead_partial": true,
-      "lead_through": "22/11",
-      "lead_cost": 34315076,
-      "dau": 14669,
-      "save_ad_d0": 1275,
-      "save_ad_rate": 0.0869,
+      "lead_through": "23/11",
+      "lead_cost": 36348924,
+      "dau": 15094,
+      "save_ad_d0": 1305,
+      "save_ad_rate": 0.0865,
       "save_partial": true,
-      "save_through": "29/11"
+      "save_through": "30/11"
     },
     {
       "name": "gg_growth_pty_app_android_install_app_maxinstall_comparead_bau_1111226",
@@ -14427,24 +14425,24 @@
       "cpi": 5799,
       "new_user": 1089,
       "cpnu": 5975,
-      "d0": 1332,
+      "d0": 1333,
       "d1": 397,
       "d7": 180,
-      "d0_d1": 1331,
-      "d0_d7": 1325,
-      "rr_d1": 0.2983,
-      "rr_d7": 0.1358,
+      "d0_d1": 1332,
+      "d0_d7": 1327,
+      "rr_d1": 0.298,
+      "rr_d7": 0.1356,
       "lead": 296,
       "cpl": 21982,
       "lead_event": 591,
       "cpl_event": 11009,
       "lead_partial": true,
-      "lead_through": "22/11",
-      "dau": 1322,
+      "lead_through": "23/11",
+      "dau": 1323,
       "save_ad_d0": 92,
-      "save_ad_rate": 0.0696,
+      "save_ad_rate": 0.0695,
       "save_partial": true,
-      "save_through": "29/11"
+      "save_through": "30/11"
     },
     {
       "name": "gg_growth_pty_app_android_install_app_maxinstall_comparead_bau_111126",
@@ -14452,30 +14450,30 @@
       "channel": "GG",
       "vertical": "pty",
       "phase": "install",
-      "cost": 18509475,
-      "install": 3028,
-      "cpi": 6113,
-      "new_user": 2635,
-      "cpnu": 7024,
-      "d0": 2635,
-      "d1": 752,
-      "d7": 122,
-      "d0_d1": 2407,
-      "d0_d7": 970,
-      "rr_d1": 0.3124,
-      "rr_d7": 0.1258,
-      "lead": 245,
-      "cpl": 29291,
-      "lead_event": 1214,
-      "cpl_event": 15247,
+      "cost": 19972857,
+      "install": 3249,
+      "cpi": 6147,
+      "new_user": 2847,
+      "cpnu": 7015,
+      "d0": 2847,
+      "d1": 812,
+      "d7": 149,
+      "d0_d1": 2635,
+      "d0_d7": 1183,
+      "rr_d1": 0.3082,
+      "rr_d7": 0.126,
+      "lead": 294,
+      "cpl": 29533,
+      "lead_event": 1307,
+      "cpl_event": 15281,
       "lead_partial": true,
-      "lead_through": "22/11",
-      "lead_cost": 7176248,
-      "dau": 2612,
-      "save_ad_d0": 236,
-      "save_ad_rate": 0.0904,
+      "lead_through": "23/11",
+      "lead_cost": 8682763,
+      "dau": 2821,
+      "save_ad_d0": 251,
+      "save_ad_rate": 0.089,
       "save_partial": true,
-      "save_through": "29/11"
+      "save_through": "30/11"
     },
     {
       "name": "gg_growth_pty_app_ios_install_app_maxinstall_b2s_bau_100226_targeting",
@@ -14483,30 +14481,30 @@
       "channel": "GG",
       "vertical": "pty",
       "phase": "install",
-      "cost": 52151449,
-      "install": 384,
-      "cpi": 135811,
-      "new_user": 1077,
-      "cpnu": 48423,
-      "d0": 1077,
-      "d1": 309,
-      "d7": 96,
-      "d0_d1": 1055,
-      "d0_d7": 841,
-      "rr_d1": 0.2929,
-      "rr_d7": 0.1141,
-      "lead": 236,
-      "cpl": 160202,
-      "lead_event": 631,
-      "cpl_event": 82649,
+      "cost": 54010123,
+      "install": 400,
+      "cpi": 135025,
+      "new_user": 1111,
+      "cpnu": 48614,
+      "d0": 1111,
+      "d1": 313,
+      "d7": 102,
+      "d0_d1": 1077,
+      "d0_d7": 874,
+      "rr_d1": 0.2906,
+      "rr_d7": 0.1167,
+      "lead": 247,
+      "cpl": 161715,
+      "lead_event": 646,
+      "cpl_event": 83607,
       "lead_partial": true,
-      "lead_through": "22/11",
-      "lead_cost": 37807665,
-      "dau": 1076,
-      "save_ad_d0": 95,
-      "save_ad_rate": 0.0883,
+      "lead_through": "23/11",
+      "lead_cost": 39943706,
+      "dau": 1110,
+      "save_ad_d0": 97,
+      "save_ad_rate": 0.0874,
       "save_partial": true,
-      "save_through": "29/11"
+      "save_through": "30/11"
     },
     {
       "name": "gg_growth_pty_app_ios_install_app_maxinstall_comparead_bau_111126",
@@ -14514,30 +14512,30 @@
       "channel": "GG",
       "vertical": "pty",
       "phase": "install",
-      "cost": 19121367,
-      "install": 134,
-      "cpi": 142697,
-      "new_user": 259,
-      "cpnu": 73828,
-      "d0": 259,
-      "d1": 73,
-      "d7": 12,
-      "d0_d1": 243,
-      "d0_d7": 144,
-      "rr_d1": 0.3004,
-      "rr_d7": 0.0833,
-      "lead": 40,
-      "cpl": 308159,
-      "lead_event": 163,
-      "cpl_event": 117309,
+      "cost": 20001317,
+      "install": 143,
+      "cpi": 139869,
+      "new_user": 270,
+      "cpnu": 74079,
+      "d0": 270,
+      "d1": 78,
+      "d7": 14,
+      "d0_d1": 259,
+      "d0_d7": 164,
+      "rr_d1": 0.3012,
+      "rr_d7": 0.0854,
+      "lead": 47,
+      "cpl": 283560,
+      "lead_event": 164,
+      "cpl_event": 121959,
       "lead_partial": true,
-      "lead_through": "22/11",
-      "lead_cost": 12326379,
-      "dau": 259,
-      "save_ad_d0": 28,
-      "save_ad_rate": 0.1081,
+      "lead_through": "23/11",
+      "lead_cost": 13327329,
+      "dau": 270,
+      "save_ad_d0": 29,
+      "save_ad_rate": 0.1074,
       "save_partial": true,
-      "save_through": "29/11"
+      "save_through": "30/11"
     },
     {
       "name": "gpt_growth_gds_app_all_install_click_pro_general_bau_102726_app platform",
@@ -14562,12 +14560,12 @@
       "lead_event": 20,
       "cpl_event": 0,
       "lead_partial": true,
-      "lead_through": "22/11",
+      "lead_through": "23/11",
       "dau": 2,
       "save_ad_d0": 1,
       "save_ad_rate": 0.5,
       "save_partial": true,
-      "save_through": "29/11"
+      "save_through": "30/11"
     },
     {
       "name": "gpt_growth_job_app_all_install_click_pro_general_bau_102026",
@@ -14592,12 +14590,12 @@
       "lead_event": 0,
       "cpl_event": null,
       "lead_partial": true,
-      "lead_through": "22/11",
+      "lead_through": "23/11",
       "dau": 1,
       "save_ad_d0": 0,
       "save_ad_rate": 0.0,
       "save_partial": true,
-      "save_through": "29/11"
+      "save_through": "30/11"
     },
     {
       "name": "gpt_growth_pty_app_all_install_click_pro_general_bau_102026",
@@ -14622,12 +14620,12 @@
       "lead_event": null,
       "cpl_event": null,
       "lead_partial": true,
-      "lead_through": "22/11",
+      "lead_through": "23/11",
       "dau": null,
       "save_ad_d0": null,
       "save_ad_rate": null,
       "save_partial": true,
-      "save_through": "29/11"
+      "save_through": "30/11"
     },
     {
       "name": "gpt_growth_pty_app_all_install_click_pro_general_bau_102326_app platform",
@@ -14652,12 +14650,12 @@
       "lead_event": null,
       "cpl_event": null,
       "lead_partial": true,
-      "lead_through": "22/11",
+      "lead_through": "23/11",
       "dau": null,
       "save_ad_d0": null,
       "save_ad_rate": null,
       "save_partial": true,
-      "save_through": "29/11"
+      "save_through": "30/11"
     },
     {
       "name": "job_appinstall_inapp_android_adview_7d",
@@ -14665,30 +14663,30 @@
       "channel": "GG",
       "vertical": "job",
       "phase": "install",
-      "cost": 70168761,
-      "install": 12805,
-      "cpi": 5480,
-      "new_user": 13084,
-      "cpnu": 5363,
-      "d0": 13189,
-      "d1": 4379,
-      "d7": 926,
-      "d0_d1": 12074,
-      "d0_d7": 5961,
-      "rr_d1": 0.3627,
-      "rr_d7": 0.1553,
-      "lead": 1568,
-      "cpl": 25200,
-      "lead_event": 6666,
-      "cpl_event": 10526,
+      "cost": 74191421,
+      "install": 13782,
+      "cpi": 5383,
+      "new_user": 14088,
+      "cpnu": 5266,
+      "d0": 14193,
+      "d1": 4815,
+      "d7": 1060,
+      "d0_d1": 13189,
+      "d0_d7": 6881,
+      "rr_d1": 0.3651,
+      "rr_d7": 0.154,
+      "lead": 1807,
+      "cpl": 24212,
+      "lead_event": 7264,
+      "cpl_event": 10214,
       "lead_partial": true,
-      "lead_through": "22/11",
-      "lead_cost": 39513410,
-      "dau": 13083,
-      "save_ad_d0": 1275,
-      "save_ad_rate": 0.0975,
+      "lead_through": "23/11",
+      "lead_cost": 43751183,
+      "dau": 14083,
+      "save_ad_d0": 1388,
+      "save_ad_rate": 0.0986,
       "save_partial": true,
-      "save_through": "29/11"
+      "save_through": "30/11"
     },
     {
       "name": "job_appinstall_inapp_android_make_lead_30d",
@@ -14696,30 +14694,30 @@
       "channel": "GG",
       "vertical": "job",
       "phase": "install",
-      "cost": 78444525,
-      "install": 15659,
-      "cpi": 5010,
-      "new_user": 16515,
-      "cpnu": 4750,
-      "d0": 16515,
-      "d1": 7249,
-      "d7": 2653,
-      "d0_d1": 16180,
-      "d0_d7": 14102,
-      "rr_d1": 0.448,
-      "rr_d7": 0.1881,
-      "lead": 3874,
-      "cpl": 18410,
-      "lead_event": 6738,
-      "cpl_event": 11642,
+      "cost": 79891630,
+      "install": 16002,
+      "cpi": 4993,
+      "new_user": 16890,
+      "cpnu": 4730,
+      "d0": 16890,
+      "d1": 7410,
+      "d7": 2726,
+      "d0_d1": 16515,
+      "d0_d7": 14520,
+      "rr_d1": 0.4487,
+      "rr_d7": 0.1877,
+      "lead": 3988,
+      "cpl": 18211,
+      "lead_event": 6889,
+      "cpl_event": 11597,
       "lead_partial": true,
-      "lead_through": "22/11",
-      "lead_cost": 71322018,
-      "dau": 16370,
-      "save_ad_d0": 1241,
-      "save_ad_rate": 0.0758,
+      "lead_through": "23/11",
+      "lead_cost": 72625100,
+      "dau": 16745,
+      "save_ad_d0": 1279,
+      "save_ad_rate": 0.0764,
       "save_partial": true,
-      "save_through": "29/11"
+      "save_through": "30/11"
     },
     {
       "name": "pty_appinstall_inapp_action_user_android_make_lead_30d",
@@ -14727,30 +14725,30 @@
       "channel": "GG",
       "vertical": "pty",
       "phase": "install",
-      "cost": 31510146,
-      "install": 1362,
-      "cpi": 23135,
-      "new_user": 1412,
-      "cpnu": 22316,
-      "d0": 1412,
-      "d1": 467,
-      "d7": 193,
-      "d0_d1": 1401,
-      "d0_d7": 1367,
-      "rr_d1": 0.3333,
-      "rr_d7": 0.1412,
-      "lead": 309,
-      "cpl": 101797,
+      "cost": 31517571,
+      "install": 1369,
+      "cpi": 23022,
+      "new_user": 1422,
+      "cpnu": 22164,
+      "d0": 1422,
+      "d1": 470,
+      "d7": 194,
+      "d0_d1": 1412,
+      "d0_d7": 1375,
+      "rr_d1": 0.3329,
+      "rr_d7": 0.1411,
+      "lead": 313,
+      "cpl": 100514,
       "lead_event": 560,
-      "cpl_event": 56268,
+      "cpl_event": 56281,
       "lead_partial": true,
-      "lead_through": "22/11",
-      "lead_cost": 31455221,
-      "dau": 1396,
+      "lead_through": "23/11",
+      "lead_cost": 31461026,
+      "dau": 1406,
       "save_ad_d0": 106,
-      "save_ad_rate": 0.0759,
+      "save_ad_rate": 0.0754,
       "save_partial": true,
-      "save_through": "29/11"
+      "save_through": "30/11"
     },
     {
       "name": "pty_appinstall_inapp_action_user_android_view_item_list",
@@ -14763,24 +14761,24 @@
       "cpi": 33753,
       "new_user": 826,
       "cpnu": 33507,
-      "d0": 887,
-      "d1": 247,
+      "d0": 891,
+      "d1": 248,
       "d7": 119,
-      "d0_d1": 886,
-      "d0_d7": 873,
-      "rr_d1": 0.2788,
-      "rr_d7": 0.1363,
+      "d0_d1": 887,
+      "d0_d7": 875,
+      "rr_d1": 0.2796,
+      "rr_d7": 0.136,
       "lead": 176,
       "cpl": 157257,
       "lead_event": 286,
       "cpl_event": 96773,
       "lead_partial": true,
-      "lead_through": "22/11",
-      "dau": 880,
+      "lead_through": "23/11",
+      "dau": 884,
       "save_ad_d0": 45,
-      "save_ad_rate": 0.0511,
+      "save_ad_rate": 0.0509,
       "save_partial": true,
-      "save_through": "29/11"
+      "save_through": "30/11"
     }
   ],
   "camp_daily": [
@@ -41029,7 +41027,7 @@
       "d0": 15,
       "d1": 6,
       "d0_d1": 15,
-      "lead": null,
+      "lead": 3,
       "dau": 15,
       "save_ad_d0": 2,
       "lead_event": 10
@@ -41043,7 +41041,7 @@
       "d0": 19,
       "d1": 4,
       "d0_d1": 19,
-      "lead": null,
+      "lead": 6,
       "dau": 19,
       "save_ad_d0": 4,
       "lead_event": 13
@@ -41057,7 +41055,7 @@
       "d0": 223,
       "d1": 94,
       "d0_d1": 223,
-      "lead": null,
+      "lead": 73,
       "dau": 223,
       "save_ad_d0": 32,
       "lead_event": 181
@@ -41071,7 +41069,7 @@
       "d0": 15,
       "d1": 4,
       "d0_d1": 15,
-      "lead": null,
+      "lead": 4,
       "dau": 15,
       "save_ad_d0": 2,
       "lead_event": 11
@@ -41085,7 +41083,7 @@
       "d0": 40,
       "d1": 9,
       "d0_d1": 40,
-      "lead": null,
+      "lead": 8,
       "dau": 40,
       "save_ad_d0": 4,
       "lead_event": 28
@@ -41099,7 +41097,7 @@
       "d0": 19,
       "d1": 7,
       "d0_d1": 19,
-      "lead": null,
+      "lead": 3,
       "dau": 19,
       "save_ad_d0": 1,
       "lead_event": 6
@@ -41113,7 +41111,7 @@
       "d0": 51,
       "d1": 16,
       "d0_d1": 51,
-      "lead": null,
+      "lead": 9,
       "dau": 49,
       "save_ad_d0": 4,
       "lead_event": 11
@@ -41127,7 +41125,7 @@
       "d0": 1381,
       "d1": 557,
       "d0_d1": 1381,
-      "lead": null,
+      "lead": 366,
       "dau": 1365,
       "save_ad_d0": 138,
       "lead_event": 734
@@ -41141,7 +41139,7 @@
       "d0": 723,
       "d1": 222,
       "d0_d1": 723,
-      "lead": null,
+      "lead": 181,
       "dau": 718,
       "save_ad_d0": 68,
       "lead_event": 335
@@ -41895,8 +41893,8 @@
       "cost": 1606942,
       "install": 44,
       "d0": 26,
-      "d1": null,
-      "d0_d1": null,
+      "d1": 7,
+      "d0_d1": 26,
       "lead": null,
       "dau": 26,
       "save_ad_d0": 0,
@@ -41909,8 +41907,8 @@
       "cost": 1142692,
       "install": 79,
       "d0": 49,
-      "d1": null,
-      "d0_d1": null,
+      "d1": 14,
+      "d0_d1": 49,
       "lead": null,
       "dau": 47,
       "save_ad_d0": 3,
@@ -41921,10 +41919,10 @@
       "channel": "APPLE",
       "vertical": "pty",
       "cost": 1076138,
-      "install": 437,
+      "install": 440,
       "d0": 267,
-      "d1": null,
-      "d0_d1": null,
+      "d1": 119,
+      "d0_d1": 267,
       "lead": null,
       "dau": 262,
       "save_ad_d0": 47,
@@ -41937,8 +41935,8 @@
       "cost": 742969,
       "install": 25,
       "d0": 17,
-      "d1": null,
-      "d0_d1": null,
+      "d1": 4,
+      "d0_d1": 17,
       "lead": null,
       "dau": 17,
       "save_ad_d0": 3,
@@ -41948,11 +41946,11 @@
       "date": "2026-11-29",
       "channel": "FB",
       "vertical": "gds",
-      "cost": 1033929,
+      "cost": 1034540,
       "install": 60,
       "d0": 40,
-      "d1": null,
-      "d0_d1": null,
+      "d1": 12,
+      "d0_d1": 40,
       "lead": null,
       "dau": 40,
       "save_ad_d0": 7,
@@ -41962,11 +41960,11 @@
       "date": "2026-11-29",
       "channel": "FB",
       "vertical": "pty",
-      "cost": 698116,
-      "install": 38,
+      "cost": 699135,
+      "install": 39,
       "d0": 25,
-      "d1": null,
-      "d0_d1": null,
+      "d1": 8,
+      "d0_d1": 25,
       "lead": null,
       "dau": 25,
       "save_ad_d0": 6,
@@ -41979,8 +41977,8 @@
       "cost": 199007,
       "install": 112,
       "d0": 110,
-      "d1": null,
-      "d0_d1": null,
+      "d1": 56,
+      "d0_d1": 110,
       "lead": null,
       "dau": 110,
       "save_ad_d0": 17,
@@ -41991,10 +41989,10 @@
       "channel": "GG",
       "vertical": "job",
       "cost": 8597630,
-      "install": 1421,
+      "install": 1423,
       "d0": 1490,
-      "d1": null,
-      "d0_d1": null,
+      "d1": 611,
+      "d0_d1": 1490,
       "lead": null,
       "dau": 1479,
       "save_ad_d0": 134,
@@ -42005,14 +42003,140 @@
       "channel": "GG",
       "vertical": "pty",
       "cost": 6565811,
-      "install": 668,
+      "install": 669,
       "d0": 681,
-      "d1": null,
-      "d0_d1": null,
+      "d1": 197,
+      "d0_d1": 681,
       "lead": null,
       "dau": 676,
       "save_ad_d0": 55,
       "lead_event": 256
+    },
+    {
+      "date": "2026-11-30",
+      "channel": "APPLE",
+      "vertical": "gds",
+      "cost": 1584404,
+      "install": 38,
+      "d0": 27,
+      "d1": null,
+      "d0_d1": null,
+      "lead": null,
+      "dau": 27,
+      "save_ad_d0": 4,
+      "lead_event": 20
+    },
+    {
+      "date": "2026-11-30",
+      "channel": "APPLE",
+      "vertical": "job",
+      "cost": 1646476,
+      "install": 88,
+      "d0": 49,
+      "d1": null,
+      "d0_d1": null,
+      "lead": null,
+      "dau": 49,
+      "save_ad_d0": 12,
+      "lead_event": 52
+    },
+    {
+      "date": "2026-11-30",
+      "channel": "APPLE",
+      "vertical": "pty",
+      "cost": 1100729,
+      "install": 415,
+      "d0": 257,
+      "d1": null,
+      "d0_d1": null,
+      "lead": null,
+      "dau": 257,
+      "save_ad_d0": 51,
+      "lead_event": 220
+    },
+    {
+      "date": "2026-11-30",
+      "channel": "APPLE",
+      "vertical": "veh",
+      "cost": 612033,
+      "install": 22,
+      "d0": 15,
+      "d1": null,
+      "d0_d1": null,
+      "lead": null,
+      "dau": 15,
+      "save_ad_d0": 1,
+      "lead_event": 5
+    },
+    {
+      "date": "2026-11-30",
+      "channel": "FB",
+      "vertical": "gds",
+      "cost": 893531,
+      "install": 78,
+      "d0": 59,
+      "d1": null,
+      "d0_d1": null,
+      "lead": null,
+      "dau": 59,
+      "save_ad_d0": 4,
+      "lead_event": 25
+    },
+    {
+      "date": "2026-11-30",
+      "channel": "FB",
+      "vertical": "pty",
+      "cost": 607235,
+      "install": 30,
+      "d0": 17,
+      "d1": null,
+      "d0_d1": null,
+      "lead": null,
+      "dau": 17,
+      "save_ad_d0": 1,
+      "lead_event": 11
+    },
+    {
+      "date": "2026-11-30",
+      "channel": "GG",
+      "vertical": "gds",
+      "cost": 168451,
+      "install": 79,
+      "d0": 84,
+      "d1": null,
+      "d0_d1": null,
+      "lead": null,
+      "dau": 84,
+      "save_ad_d0": 10,
+      "lead_event": 14
+    },
+    {
+      "date": "2026-11-30",
+      "channel": "GG",
+      "vertical": "job",
+      "cost": 8482252,
+      "install": 1352,
+      "d0": 1445,
+      "d1": null,
+      "d0_d1": null,
+      "lead": null,
+      "dau": 1441,
+      "save_ad_d0": 160,
+      "lead_event": 768
+    },
+    {
+      "date": "2026-11-30",
+      "channel": "GG",
+      "vertical": "pty",
+      "cost": 6217820,
+      "install": 694,
+      "d0": 700,
+      "d1": null,
+      "d0_d1": null,
+      "lead": null,
+      "dau": 694,
+      "save_ad_d0": 48,
+      "lead_event": 308
     }
   ],
   "camp_daily_by_name": [
@@ -143531,7 +143655,7 @@
       "d0": 2,
       "d1": 0,
       "d0_d1": 2,
-      "lead": null,
+      "lead": 0,
       "dau": 2,
       "save_ad_d0": 0,
       "lead_event": 0
@@ -143546,7 +143670,7 @@
       "d0": 3,
       "d1": 2,
       "d0_d1": 3,
-      "lead": null,
+      "lead": 1,
       "dau": 3,
       "save_ad_d0": 0,
       "lead_event": 3
@@ -143561,7 +143685,7 @@
       "d0": 10,
       "d1": 4,
       "d0_d1": 10,
-      "lead": null,
+      "lead": 2,
       "dau": 10,
       "save_ad_d0": 2,
       "lead_event": 7
@@ -143591,7 +143715,7 @@
       "d0": 19,
       "d1": 4,
       "d0_d1": 19,
-      "lead": null,
+      "lead": 6,
       "dau": 19,
       "save_ad_d0": 4,
       "lead_event": 13
@@ -143621,7 +143745,7 @@
       "d0": 3,
       "d1": 0,
       "d0_d1": 3,
-      "lead": null,
+      "lead": 1,
       "dau": 3,
       "save_ad_d0": 0,
       "lead_event": 18
@@ -143636,7 +143760,7 @@
       "d0": 209,
       "d1": 91,
       "d0_d1": 209,
-      "lead": null,
+      "lead": 70,
       "dau": 209,
       "save_ad_d0": 30,
       "lead_event": 156
@@ -143651,7 +143775,7 @@
       "d0": 10,
       "d1": 3,
       "d0_d1": 10,
-      "lead": null,
+      "lead": 2,
       "dau": 10,
       "save_ad_d0": 2,
       "lead_event": 7
@@ -143666,7 +143790,7 @@
       "d0": 1,
       "d1": 0,
       "d0_d1": 1,
-      "lead": null,
+      "lead": 0,
       "dau": 1,
       "save_ad_d0": 0,
       "lead_event": 0
@@ -143681,7 +143805,7 @@
       "d0": 1,
       "d1": 0,
       "d0_d1": 1,
-      "lead": null,
+      "lead": 0,
       "dau": 1,
       "save_ad_d0": 0,
       "lead_event": 0
@@ -143696,7 +143820,7 @@
       "d0": 2,
       "d1": 0,
       "d0_d1": 2,
-      "lead": null,
+      "lead": 0,
       "dau": 2,
       "save_ad_d0": 0,
       "lead_event": 0
@@ -143711,7 +143835,7 @@
       "d0": 12,
       "d1": 4,
       "d0_d1": 12,
-      "lead": null,
+      "lead": 4,
       "dau": 12,
       "save_ad_d0": 2,
       "lead_event": 11
@@ -143726,7 +143850,7 @@
       "d0": 51,
       "d1": 16,
       "d0_d1": 51,
-      "lead": null,
+      "lead": 9,
       "dau": 49,
       "save_ad_d0": 4,
       "lead_event": 11
@@ -143741,7 +143865,7 @@
       "d0": 40,
       "d1": 9,
       "d0_d1": 40,
-      "lead": null,
+      "lead": 8,
       "dau": 40,
       "save_ad_d0": 4,
       "lead_event": 28
@@ -143756,7 +143880,7 @@
       "d0": 19,
       "d1": 7,
       "d0_d1": 19,
-      "lead": null,
+      "lead": 3,
       "dau": 19,
       "save_ad_d0": 1,
       "lead_event": 6
@@ -143771,7 +143895,7 @@
       "d0": 43,
       "d1": 9,
       "d0_d1": 43,
-      "lead": null,
+      "lead": 13,
       "dau": 43,
       "save_ad_d0": 10,
       "lead_event": 42
@@ -143786,7 +143910,7 @@
       "d0": 445,
       "d1": 144,
       "d0_d1": 445,
-      "lead": null,
+      "lead": 110,
       "dau": 441,
       "save_ad_d0": 41,
       "lead_event": 203
@@ -143801,7 +143925,7 @@
       "d0": 2,
       "d1": 0,
       "d0_d1": 2,
-      "lead": null,
+      "lead": 0,
       "dau": 2,
       "save_ad_d0": 0,
       "lead_event": 0
@@ -143816,7 +143940,7 @@
       "d0": 213,
       "d1": 61,
       "d0_d1": 213,
-      "lead": null,
+      "lead": 49,
       "dau": 212,
       "save_ad_d0": 21,
       "lead_event": 87
@@ -143831,7 +143955,7 @@
       "d0": 33,
       "d1": 8,
       "d0_d1": 33,
-      "lead": null,
+      "lead": 11,
       "dau": 33,
       "save_ad_d0": 4,
       "lead_event": 23
@@ -143846,7 +143970,7 @@
       "d0": 20,
       "d1": 5,
       "d0_d1": 20,
-      "lead": null,
+      "lead": 7,
       "dau": 20,
       "save_ad_d0": 1,
       "lead_event": 8
@@ -143891,7 +144015,7 @@
       "d0": 920,
       "d1": 348,
       "d0_d1": 920,
-      "lead": null,
+      "lead": 239,
       "dau": 912,
       "save_ad_d0": 99,
       "lead_event": 544
@@ -143906,7 +144030,7 @@
       "d0": 418,
       "d1": 200,
       "d0_d1": 418,
-      "lead": null,
+      "lead": 114,
       "dau": 410,
       "save_ad_d0": 29,
       "lead_event": 148
@@ -143921,7 +144045,7 @@
       "d0": 8,
       "d1": 4,
       "d0_d1": 8,
-      "lead": null,
+      "lead": 4,
       "dau": 8,
       "save_ad_d0": 1,
       "lead_event": 14
@@ -143936,7 +144060,7 @@
       "d0": 2,
       "d1": 0,
       "d0_d1": 2,
-      "lead": null,
+      "lead": 0,
       "dau": 2,
       "save_ad_d0": 0,
       "lead_event": 0
@@ -146109,8 +146233,8 @@
       "cost": 1084160,
       "install": 23,
       "d0": 12,
-      "d1": null,
-      "d0_d1": null,
+      "d1": 2,
+      "d0_d1": 12,
       "lead": null,
       "dau": 12,
       "save_ad_d0": 0,
@@ -146124,8 +146248,8 @@
       "cost": 160822,
       "install": 16,
       "d0": 11,
-      "d1": null,
-      "d0_d1": null,
+      "d1": 3,
+      "d0_d1": 11,
       "lead": null,
       "dau": 11,
       "save_ad_d0": 0,
@@ -146139,8 +146263,8 @@
       "cost": 361961,
       "install": 5,
       "d0": 3,
-      "d1": null,
-      "d0_d1": null,
+      "d1": 2,
+      "d0_d1": 3,
       "lead": null,
       "dau": 3,
       "save_ad_d0": 0,
@@ -146169,8 +146293,8 @@
       "cost": 1049777,
       "install": 77,
       "d0": 47,
-      "d1": null,
-      "d0_d1": null,
+      "d1": 14,
+      "d0_d1": 47,
       "lead": null,
       "dau": 47,
       "save_ad_d0": 3,
@@ -146184,8 +146308,8 @@
       "cost": 35623,
       "install": 1,
       "d0": 2,
-      "d1": null,
-      "d0_d1": null,
+      "d1": 0,
+      "d0_d1": 2,
       "lead": null,
       "dau": null,
       "save_ad_d0": null,
@@ -146199,8 +146323,8 @@
       "cost": 175081,
       "install": 16,
       "d0": 10,
-      "d1": null,
-      "d0_d1": null,
+      "d1": 6,
+      "d0_d1": 10,
       "lead": null,
       "dau": 10,
       "save_ad_d0": 3,
@@ -146212,10 +146336,10 @@
       "channel": "APPLE",
       "vertical": "pty",
       "cost": 785108,
-      "install": 405,
+      "install": 408,
       "d0": 247,
-      "d1": null,
-      "d0_d1": null,
+      "d1": 112,
+      "d0_d1": 247,
       "lead": null,
       "dau": 242,
       "save_ad_d0": 42,
@@ -146229,8 +146353,8 @@
       "cost": 113200,
       "install": 15,
       "d0": 10,
-      "d1": null,
-      "d0_d1": null,
+      "d1": 1,
+      "d0_d1": 10,
       "lead": null,
       "dau": 10,
       "save_ad_d0": 2,
@@ -146274,8 +146398,8 @@
       "cost": 36646,
       "install": 6,
       "d0": 4,
-      "d1": null,
-      "d0_d1": null,
+      "d1": 0,
+      "d0_d1": 4,
       "lead": null,
       "dau": 4,
       "save_ad_d0": 0,
@@ -146289,8 +146413,8 @@
       "cost": 103720,
       "install": 9,
       "d0": 6,
-      "d1": null,
-      "d0_d1": null,
+      "d1": 1,
+      "d0_d1": 6,
       "lead": null,
       "dau": 6,
       "save_ad_d0": 0,
@@ -146304,8 +146428,8 @@
       "cost": 602602,
       "install": 10,
       "d0": 7,
-      "d1": null,
-      "d0_d1": null,
+      "d1": 3,
+      "d0_d1": 7,
       "lead": null,
       "dau": 7,
       "save_ad_d0": 3,
@@ -146319,8 +146443,8 @@
       "cost": 199007,
       "install": 112,
       "d0": 110,
-      "d1": null,
-      "d0_d1": null,
+      "d1": 56,
+      "d0_d1": 110,
       "lead": null,
       "dau": 110,
       "save_ad_d0": 17,
@@ -146331,11 +146455,11 @@
       "name": "fb_growth_gds_app_ios_install_app_pro_trendy_test_090426_creative_atc",
       "channel": "FB",
       "vertical": "gds",
-      "cost": 1033929,
+      "cost": 1034540,
       "install": 60,
       "d0": 40,
-      "d1": null,
-      "d0_d1": null,
+      "d1": 12,
+      "d0_d1": 40,
       "lead": null,
       "dau": 40,
       "save_ad_d0": 7,
@@ -146346,11 +146470,11 @@
       "name": "fb_growth_pty_app_ios_install_app_pro_b2s_bau_100926_2026theme",
       "channel": "FB",
       "vertical": "pty",
-      "cost": 698116,
-      "install": 38,
+      "cost": 699135,
+      "install": 39,
       "d0": 25,
-      "d1": null,
-      "d0_d1": null,
+      "d1": 8,
+      "d0_d1": 25,
       "lead": null,
       "dau": 25,
       "save_ad_d0": 6,
@@ -146364,8 +146488,8 @@
       "cost": 3151673,
       "install": 23,
       "d0": 40,
-      "d1": null,
-      "d0_d1": null,
+      "d1": 14,
+      "d0_d1": 40,
       "lead": null,
       "dau": 40,
       "save_ad_d0": 6,
@@ -146379,8 +146503,8 @@
       "cost": 2063169,
       "install": 407,
       "d0": 402,
-      "d1": null,
-      "d0_d1": null,
+      "d1": 124,
+      "d0_d1": 402,
       "lead": null,
       "dau": 399,
       "save_ad_d0": 31,
@@ -146388,6 +146512,426 @@
     },
     {
       "date": "2026-11-29",
+      "name": "gg_growth_pty_app_android_install_app_maxinstall_comparead_bau_1111226",
+      "channel": "GG",
+      "vertical": "pty",
+      "cost": 0,
+      "install": null,
+      "d0": 1,
+      "d1": 0,
+      "d0_d1": 1,
+      "lead": null,
+      "dau": 1,
+      "save_ad_d0": 0,
+      "lead_event": 0
+    },
+    {
+      "date": "2026-11-29",
+      "name": "gg_growth_pty_app_android_install_app_maxinstall_comparead_bau_111126",
+      "channel": "GG",
+      "vertical": "pty",
+      "cost": 1612357,
+      "install": 246,
+      "d0": 228,
+      "d1": 60,
+      "d0_d1": 228,
+      "lead": null,
+      "dau": 226,
+      "save_ad_d0": 19,
+      "lead_event": 72
+    },
+    {
+      "date": "2026-11-29",
+      "name": "gg_growth_pty_app_ios_install_app_maxinstall_b2s_bau_100226_targeting",
+      "channel": "GG",
+      "vertical": "pty",
+      "cost": 1951483,
+      "install": 6,
+      "d0": 22,
+      "d1": 4,
+      "d0_d1": 22,
+      "lead": null,
+      "dau": 22,
+      "save_ad_d0": 3,
+      "lead_event": 11
+    },
+    {
+      "date": "2026-11-29",
+      "name": "gg_growth_pty_app_ios_install_app_maxinstall_comparead_bau_111126",
+      "channel": "GG",
+      "vertical": "pty",
+      "cost": 925537,
+      "install": 7,
+      "d0": 16,
+      "d1": 5,
+      "d0_d1": 16,
+      "lead": null,
+      "dau": 16,
+      "save_ad_d0": 2,
+      "lead_event": 12
+    },
+    {
+      "date": "2026-11-29",
+      "name": "job_appinstall_inapp_android_adview_7d",
+      "channel": "GG",
+      "vertical": "job",
+      "cost": 4300219,
+      "install": 1102,
+      "d0": 1115,
+      "d1": 436,
+      "d0_d1": 1115,
+      "lead": null,
+      "dau": 1106,
+      "save_ad_d0": 106,
+      "lead_event": 449
+    },
+    {
+      "date": "2026-11-29",
+      "name": "job_appinstall_inapp_android_make_lead_30d",
+      "channel": "GG",
+      "vertical": "job",
+      "cost": 1145738,
+      "install": 298,
+      "d0": 335,
+      "d1": 161,
+      "d0_d1": 335,
+      "lead": null,
+      "dau": 333,
+      "save_ad_d0": 22,
+      "lead_event": 86
+    },
+    {
+      "date": "2026-11-29",
+      "name": "pty_appinstall_inapp_action_user_android_make_lead_30d",
+      "channel": "GG",
+      "vertical": "pty",
+      "cost": 13265,
+      "install": 3,
+      "d0": 11,
+      "d1": 3,
+      "d0_d1": 11,
+      "lead": null,
+      "dau": 11,
+      "save_ad_d0": 0,
+      "lead_event": 1
+    },
+    {
+      "date": "2026-11-29",
+      "name": "pty_appinstall_inapp_action_user_android_view_item_list",
+      "channel": "GG",
+      "vertical": "pty",
+      "cost": 0,
+      "install": null,
+      "d0": 1,
+      "d1": 1,
+      "d0_d1": 1,
+      "lead": null,
+      "dau": 1,
+      "save_ad_d0": 0,
+      "lead_event": 0
+    },
+    {
+      "date": "2026-11-30",
+      "name": "asa_growth_gds_app_ios_install_PDPpage_pro_similarcate_bau_111026",
+      "channel": "APPLE",
+      "vertical": "gds",
+      "cost": 0,
+      "install": 0,
+      "d0": null,
+      "d1": null,
+      "d0_d1": null,
+      "lead": null,
+      "dau": null,
+      "save_ad_d0": null,
+      "lead_event": null
+    },
+    {
+      "date": "2026-11-30",
+      "name": "asa_growth_gds_app_ios_install_search_pro_competitor_bau_090726",
+      "channel": "APPLE",
+      "vertical": "gds",
+      "cost": 939347,
+      "install": 17,
+      "d0": 10,
+      "d1": null,
+      "d0_d1": null,
+      "lead": null,
+      "dau": 10,
+      "save_ad_d0": 1,
+      "lead_event": 0
+    },
+    {
+      "date": "2026-11-30",
+      "name": "asa_growth_gds_app_ios_install_search_pro_general_bau_082126",
+      "channel": "APPLE",
+      "vertical": "gds",
+      "cost": 93717,
+      "install": 12,
+      "d0": 11,
+      "d1": null,
+      "d0_d1": null,
+      "lead": null,
+      "dau": 11,
+      "save_ad_d0": 1,
+      "lead_event": 13
+    },
+    {
+      "date": "2026-11-30",
+      "name": "asa_growth_gds_app_ios_install_searchtab_pro_n/a_bau_111026",
+      "channel": "APPLE",
+      "vertical": "gds",
+      "cost": 551340,
+      "install": 9,
+      "d0": 6,
+      "d1": null,
+      "d0_d1": null,
+      "lead": null,
+      "dau": 6,
+      "save_ad_d0": 2,
+      "lead_event": 7
+    },
+    {
+      "date": "2026-11-30",
+      "name": "asa_growth_job_app_ios_install_search_pro_competitor_bau_090726",
+      "channel": "APPLE",
+      "vertical": "job",
+      "cost": 50421,
+      "install": 2,
+      "d0": 1,
+      "d1": null,
+      "d0_d1": null,
+      "lead": null,
+      "dau": 1,
+      "save_ad_d0": 0,
+      "lead_event": 0
+    },
+    {
+      "date": "2026-11-30",
+      "name": "asa_growth_job_app_ios_install_search_pro_competitor_bau_091626_broad",
+      "channel": "APPLE",
+      "vertical": "job",
+      "cost": 1465023,
+      "install": 81,
+      "d0": 45,
+      "d1": null,
+      "d0_d1": null,
+      "lead": null,
+      "dau": 45,
+      "save_ad_d0": 12,
+      "lead_event": 51
+    },
+    {
+      "date": "2026-11-30",
+      "name": "asa_growth_job_app_ios_install_search_pro_general_bau_090326",
+      "channel": "APPLE",
+      "vertical": "job",
+      "cost": 131032,
+      "install": 5,
+      "d0": 3,
+      "d1": null,
+      "d0_d1": null,
+      "lead": null,
+      "dau": 3,
+      "save_ad_d0": 0,
+      "lead_event": 1
+    },
+    {
+      "date": "2026-11-30",
+      "name": "asa_growth_pty_app_ios_install_search_pro_competitor_bau_082126",
+      "channel": "APPLE",
+      "vertical": "pty",
+      "cost": 201489,
+      "install": 15,
+      "d0": 9,
+      "d1": null,
+      "d0_d1": null,
+      "lead": null,
+      "dau": 9,
+      "save_ad_d0": 5,
+      "lead_event": 5
+    },
+    {
+      "date": "2026-11-30",
+      "name": "asa_growth_pty_app_ios_install_search_pro_competitor_bau_100726_broad",
+      "channel": "APPLE",
+      "vertical": "pty",
+      "cost": 789835,
+      "install": 376,
+      "d0": 238,
+      "d1": null,
+      "d0_d1": null,
+      "lead": null,
+      "dau": 238,
+      "save_ad_d0": 44,
+      "lead_event": 212
+    },
+    {
+      "date": "2026-11-30",
+      "name": "asa_growth_pty_let_app_ios_install_search_pro_general_bau_082126",
+      "channel": "APPLE",
+      "vertical": "pty",
+      "cost": 99199,
+      "install": 22,
+      "d0": 8,
+      "d1": null,
+      "d0_d1": null,
+      "lead": null,
+      "dau": 8,
+      "save_ad_d0": 1,
+      "lead_event": 3
+    },
+    {
+      "date": "2026-11-30",
+      "name": "asa_growth_pty_let_app_ios_install_search_pro_general_bau_101426_house",
+      "channel": "APPLE",
+      "vertical": "pty",
+      "cost": 0,
+      "install": 0,
+      "d0": null,
+      "d1": null,
+      "d0_d1": null,
+      "lead": null,
+      "dau": null,
+      "save_ad_d0": null,
+      "lead_event": null
+    },
+    {
+      "date": "2026-11-30",
+      "name": "asa_growth_pty_sell_app_ios_install_search_pro_general_bau_090726",
+      "channel": "APPLE",
+      "vertical": "pty",
+      "cost": 10207,
+      "install": 2,
+      "d0": 2,
+      "d1": null,
+      "d0_d1": null,
+      "lead": null,
+      "dau": 2,
+      "save_ad_d0": 1,
+      "lead_event": 0
+    },
+    {
+      "date": "2026-11-30",
+      "name": "asa_growth_veh_app_ios_install_search_pro_competitor_bau_090726",
+      "channel": "APPLE",
+      "vertical": "veh",
+      "cost": 11550,
+      "install": 4,
+      "d0": 3,
+      "d1": null,
+      "d0_d1": null,
+      "lead": null,
+      "dau": 3,
+      "save_ad_d0": 0,
+      "lead_event": 0
+    },
+    {
+      "date": "2026-11-30",
+      "name": "asa_growth_veh_app_ios_install_search_pro_general_bau_090726",
+      "channel": "APPLE",
+      "vertical": "veh",
+      "cost": 30799,
+      "install": 3,
+      "d0": 1,
+      "d1": null,
+      "d0_d1": null,
+      "lead": null,
+      "dau": 1,
+      "save_ad_d0": 0,
+      "lead_event": 0
+    },
+    {
+      "date": "2026-11-30",
+      "name": "asa_growth_veh_app_ios_install_search_pro_general_bau_091126_broad",
+      "channel": "APPLE",
+      "vertical": "veh",
+      "cost": 569684,
+      "install": 15,
+      "d0": 11,
+      "d1": null,
+      "d0_d1": null,
+      "lead": null,
+      "dau": 11,
+      "save_ad_d0": 1,
+      "lead_event": 5
+    },
+    {
+      "date": "2026-11-30",
+      "name": "digital_app_install_android_mobile_hcm_make_lead",
+      "channel": "GG",
+      "vertical": "gds",
+      "cost": 168451,
+      "install": 79,
+      "d0": 84,
+      "d1": null,
+      "d0_d1": null,
+      "lead": null,
+      "dau": 84,
+      "save_ad_d0": 10,
+      "lead_event": 14
+    },
+    {
+      "date": "2026-11-30",
+      "name": "fb_growth_gds_app_ios_install_app_pro_trendy_test_090426_creative_atc",
+      "channel": "FB",
+      "vertical": "gds",
+      "cost": 893531,
+      "install": 78,
+      "d0": 59,
+      "d1": null,
+      "d0_d1": null,
+      "lead": null,
+      "dau": 59,
+      "save_ad_d0": 4,
+      "lead_event": 25
+    },
+    {
+      "date": "2026-11-30",
+      "name": "fb_growth_pty_app_ios_install_app_pro_b2s_bau_100926_2026theme",
+      "channel": "FB",
+      "vertical": "pty",
+      "cost": 607235,
+      "install": 30,
+      "d0": 17,
+      "d1": null,
+      "d0_d1": null,
+      "lead": null,
+      "dau": 17,
+      "save_ad_d0": 1,
+      "lead_event": 11
+    },
+    {
+      "date": "2026-11-30",
+      "name": "gg_growth_job_app_ios_install_app_inappaction_general_bau_100126_makelead30d",
+      "channel": "GG",
+      "vertical": "job",
+      "cost": 3012487,
+      "install": 34,
+      "d0": 66,
+      "d1": null,
+      "d0_d1": null,
+      "lead": null,
+      "dau": 66,
+      "save_ad_d0": 9,
+      "lead_event": 19
+    },
+    {
+      "date": "2026-11-30",
+      "name": "gg_growth_pty_app_android_install_app_maxinstall_b2s_bau_080626_targeting",
+      "channel": "GG",
+      "vertical": "pty",
+      "cost": 2008389,
+      "install": 442,
+      "d0": 428,
+      "d1": null,
+      "d0_d1": null,
+      "lead": null,
+      "dau": 425,
+      "save_ad_d0": 30,
+      "lead_event": 199
+    },
+    {
+      "date": "2026-11-30",
       "name": "gg_growth_pty_app_android_install_app_maxinstall_comparead_bau_1111226",
       "channel": "GG",
       "vertical": "pty",
@@ -146402,107 +146946,107 @@
       "lead_event": 0
     },
     {
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "name": "gg_growth_pty_app_android_install_app_maxinstall_comparead_bau_111126",
       "channel": "GG",
       "vertical": "pty",
-      "cost": 1612357,
-      "install": 245,
-      "d0": 228,
+      "cost": 1463382,
+      "install": 220,
+      "d0": 212,
       "d1": null,
       "d0_d1": null,
       "lead": null,
-      "dau": 226,
-      "save_ad_d0": 19,
-      "lead_event": 72
+      "dau": 209,
+      "save_ad_d0": 15,
+      "lead_event": 93
     },
     {
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "name": "gg_growth_pty_app_ios_install_app_maxinstall_b2s_bau_100226_targeting",
       "channel": "GG",
       "vertical": "pty",
-      "cost": 1951483,
-      "install": 6,
-      "d0": 22,
+      "cost": 1858674,
+      "install": 16,
+      "d0": 34,
       "d1": null,
       "d0_d1": null,
       "lead": null,
-      "dau": 22,
-      "save_ad_d0": 3,
-      "lead_event": 11
+      "dau": 34,
+      "save_ad_d0": 2,
+      "lead_event": 15
     },
     {
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "name": "gg_growth_pty_app_ios_install_app_maxinstall_comparead_bau_111126",
       "channel": "GG",
       "vertical": "pty",
-      "cost": 925537,
-      "install": 7,
-      "d0": 16,
-      "d1": null,
-      "d0_d1": null,
-      "lead": null,
-      "dau": 16,
-      "save_ad_d0": 2,
-      "lead_event": 12
-    },
-    {
-      "date": "2026-11-29",
-      "name": "job_appinstall_inapp_android_adview_7d",
-      "channel": "GG",
-      "vertical": "job",
-      "cost": 4300219,
-      "install": 1100,
-      "d0": 1115,
-      "d1": null,
-      "d0_d1": null,
-      "lead": null,
-      "dau": 1106,
-      "save_ad_d0": 106,
-      "lead_event": 449
-    },
-    {
-      "date": "2026-11-29",
-      "name": "job_appinstall_inapp_android_make_lead_30d",
-      "channel": "GG",
-      "vertical": "job",
-      "cost": 1145738,
-      "install": 298,
-      "d0": 335,
-      "d1": null,
-      "d0_d1": null,
-      "lead": null,
-      "dau": 333,
-      "save_ad_d0": 22,
-      "lead_event": 86
-    },
-    {
-      "date": "2026-11-29",
-      "name": "pty_appinstall_inapp_action_user_android_make_lead_30d",
-      "channel": "GG",
-      "vertical": "pty",
-      "cost": 13265,
-      "install": 3,
+      "cost": 879950,
+      "install": 9,
       "d0": 11,
       "d1": null,
       "d0_d1": null,
       "lead": null,
       "dau": 11,
-      "save_ad_d0": 0,
+      "save_ad_d0": 1,
       "lead_event": 1
     },
     {
-      "date": "2026-11-29",
+      "date": "2026-11-30",
+      "name": "job_appinstall_inapp_android_adview_7d",
+      "channel": "GG",
+      "vertical": "job",
+      "cost": 4022660,
+      "install": 975,
+      "d0": 1004,
+      "d1": null,
+      "d0_d1": null,
+      "lead": null,
+      "dau": 1000,
+      "save_ad_d0": 113,
+      "lead_event": 598
+    },
+    {
+      "date": "2026-11-30",
+      "name": "job_appinstall_inapp_android_make_lead_30d",
+      "channel": "GG",
+      "vertical": "job",
+      "cost": 1447105,
+      "install": 343,
+      "d0": 375,
+      "d1": null,
+      "d0_d1": null,
+      "lead": null,
+      "dau": 375,
+      "save_ad_d0": 38,
+      "lead_event": 151
+    },
+    {
+      "date": "2026-11-30",
+      "name": "pty_appinstall_inapp_action_user_android_make_lead_30d",
+      "channel": "GG",
+      "vertical": "pty",
+      "cost": 7425,
+      "install": 7,
+      "d0": 10,
+      "d1": null,
+      "d0_d1": null,
+      "lead": null,
+      "dau": 10,
+      "save_ad_d0": 0,
+      "lead_event": 0
+    },
+    {
+      "date": "2026-11-30",
       "name": "pty_appinstall_inapp_action_user_android_view_item_list",
       "channel": "GG",
       "vertical": "pty",
       "cost": 0,
       "install": null,
-      "d0": 1,
+      "d0": 4,
       "d1": null,
       "d0_d1": null,
       "lead": null,
-      "dau": 1,
+      "dau": 4,
       "save_ad_d0": 0,
       "lead_event": 0
     }
@@ -146980,49 +147524,49 @@
       "month": "Nov 2026",
       "channel": "FB",
       "vertical": "gds",
-      "install": 1996
+      "install": 2061
     },
     {
       "month": "Nov 2026",
       "channel": "FB",
       "vertical": "job",
-      "install": 461
+      "install": 500
     },
     {
       "month": "Nov 2026",
       "channel": "FB",
       "vertical": "pty",
-      "install": 546
+      "install": 573
     },
     {
       "month": "Nov 2026",
       "channel": "FB",
       "vertical": "veh",
-      "install": 1214
+      "install": 1255
     },
     {
       "month": "Nov 2026",
       "channel": "GG",
       "vertical": "gds",
-      "install": 847
+      "install": 877
     },
     {
       "month": "Nov 2026",
       "channel": "GG",
       "vertical": "job",
-      "install": 788
+      "install": 822
     },
     {
       "month": "Nov 2026",
       "channel": "GG",
       "vertical": "pty",
-      "install": 3073
+      "install": 3120
     },
     {
       "month": "Nov 2026",
       "channel": "GG",
       "vertical": "veh",
-      "install": 284
+      "install": 291
     }
   ],
   "demand_install_from": "2026-01-01",
@@ -147299,13 +147843,141 @@
     }
   ],
   "camp_status": {
-    "fb_growth_pty_app_android_install_app_pro_thodia_bau_072126_HCM_atc": {
+    "job_appinstall_inapp_android_adview_7d": {
+      "active": true,
+      "last_cost_day": "2026-11-30"
+    },
+    "job_appinstall_mass_android": {
+      "active": false,
+      "last_cost_day": "2026-09-03"
+    },
+    "fb_growth_pty_app_android_install_app_pro_thodia_bau_072126_VN_atc": {
       "active": false,
       "last_cost_day": "2026-08-31"
+    },
+    "fb_growth_pty_app_android_install_app_rtg_thodia_bau_072126_VN_atc": {
+      "active": false,
+      "last_cost_day": "2026-09-03"
+    },
+    "digital_gds_appinstall_fb_test_retar_live_shortcut18": {
+      "active": false,
+      "last_cost_day": "2026-06-27"
+    },
+    "gg_growth_job_app_android_install_app_maxinstall_ngayhoivieclam_bau_210826": {
+      "active": false,
+      "last_cost_day": "2026-09-29"
+    },
+    "asa_growth_pty_sell_app_ios_install_search_pro_general_bau_090726": {
+      "active": true,
+      "last_cost_day": "2026-11-30"
+    },
+    "digital_job_appinstall_fb_atc_web_visitor_l180d_040626": {
+      "active": false,
+      "last_cost_day": "2026-06-05"
+    },
+    "digital_app_install_android_mobile_hcm_make_lead": {
+      "active": true,
+      "last_cost_day": "2026-11-30"
+    },
+    "digital_gds_appinstall_fb_test_retar_live_shortcut11_060626": {
+      "active": false,
+      "last_cost_day": "2026-06-10"
+    },
+    "digital_gds_appinstall_fb_test_retar_live_shortcut16_110626": {
+      "active": false,
+      "last_cost_day": "2026-06-15"
+    },
+    "job_appinstall_inapp_android_make_lead_30d": {
+      "active": true,
+      "last_cost_day": "2026-11-30"
+    },
+    "job_appinstall_inapp_android_adview_7d_test_AWO": {
+      "active": false,
+      "last_cost_day": "2026-07-10"
+    },
+    "digital_gds_appinstall_fb_test_retar_live_shortcut21": {
+      "active": false,
+      "last_cost_day": "2026-06-27"
+    },
+    "gds_appinstall_android_make_lead_30d_test_live_shortcut_asset": {
+      "active": false,
+      "last_cost_day": "2026-06-28"
+    },
+    "job_appinstall_inapp_android_adview_7d_test_sgtt_asset": {
+      "active": false,
+      "last_cost_day": "2026-06-23"
+    },
+    "digital_gds_appinstall_fb_test_retar_live_shortcut24": {
+      "active": false,
+      "last_cost_day": "2026-07-03"
+    },
+    "fb_growth_pty_app_android_install_app_pro_b2s_bau_082126_2025theme": {
+      "active": false,
+      "last_cost_day": "2026-09-03"
+    },
+    "asa_growth_pty_app_ios_install_search_pro_competitor_bau_100726_broad": {
+      "active": true,
+      "last_cost_day": "2026-11-30"
+    },
+    "fb_growth_pty_app_ios_install_app_pro_b2s_bau_100926_2026theme": {
+      "active": true,
+      "last_cost_day": "2026-11-30"
+    },
+    "digital_job_appinstall_fb_atc_livestream_shortcut1_broad": {
+      "active": false,
+      "last_cost_day": "2026-06-05"
+    },
+    "gg_growth_pty_app_android_install_app_maxinstall_comparead_bau_1111226": {
+      "active": false,
+      "last_cost_day": "2026-11-16"
+    },
+    "digital_gds_appinstall_fb_test_retar_live_shortcut10_060626": {
+      "active": false,
+      "last_cost_day": "2026-06-10"
+    },
+    "digital_pty_appinstall_fb_atc_broad_040626": {
+      "active": false,
+      "last_cost_day": "2026-07-13"
+    },
+    "gds_appinstall_inapp_android_adview_7d": {
+      "active": false,
+      "last_cost_day": "2026-08-21"
+    },
+    "veh_appinstall_inapp_action_user_android_adview_7d": {
+      "active": false,
+      "last_cost_day": "2026-08-13"
+    },
+    "veh_appinstall_mass_android": {
+      "active": false,
+      "last_cost_day": "2026-08-13"
+    },
+    "digital_gds_appinstall_fb_test_retar_live10s_shortcut21": {
+      "active": false,
+      "last_cost_day": "2026-06-27"
+    },
+    "digital_gds_appinstall_fb_test_retar_live_shortcut20": {
+      "active": false,
+      "last_cost_day": "2026-06-27"
+    },
+    "gg_growth_pty_app_android_install_app_maxinstall_b2s_bau_080626_targeting": {
+      "active": true,
+      "last_cost_day": "2026-11-30"
+    },
+    "asa_growth_gds_app_ios_install_search_pro_competitor_bau_090726": {
+      "active": true,
+      "last_cost_day": "2026-11-30"
+    },
+    "digital_pty_appinstall_fb_atc_web_visitor90d_kiemdinhphim_asset": {
+      "active": false,
+      "last_cost_day": "2026-06-04"
     },
     "digital_gds_appinstall_fb_test_retar_live_shortcut12_110626": {
       "active": false,
       "last_cost_day": "2026-06-18"
+    },
+    "fb_growth_pty_app_android_install_app_pro_thodia_bau_072126_HCM_atc": {
+      "active": false,
+      "last_cost_day": "2026-08-31"
     },
     "gds_appinstall_android_make_lead_30d_test_sgtt_asset": {
       "active": false,
@@ -147323,179 +147995,31 @@
       "active": false,
       "last_cost_day": "2026-09-21"
     },
-    "digital_app_install_android_mobile_hcm_make_lead": {
-      "active": true,
-      "last_cost_day": "2026-11-29"
-    },
-    "job_appinstall_inapp_android_make_lead_30d": {
-      "active": true,
-      "last_cost_day": "2026-11-29"
-    },
-    "digital_gds_appinstall_fb_test_retar_live_shortcut24": {
+    "veh_appinstall_inapp_action_user_android_make_lead_30d": {
       "active": false,
-      "last_cost_day": "2026-07-03"
+      "last_cost_day": "2026-08-17"
     },
-    "job_appinstall_inapp_android_adview_7d_test_AWO": {
-      "active": false,
-      "last_cost_day": "2026-07-10"
-    },
-    "digital_gds_appinstall_fb_test_retar_live_shortcut11_060626": {
-      "active": false,
-      "last_cost_day": "2026-06-10"
-    },
-    "digital_job_appinstall_fb_atc_livestream_shortcut1_broad": {
-      "active": false,
-      "last_cost_day": "2026-06-05"
-    },
-    "digital_gds_appinstall_fb_test_retar_live_shortcut16_110626": {
-      "active": false,
-      "last_cost_day": "2026-06-15"
-    },
-    "gds_appinstall_android_make_lead_30d_test_live_shortcut_asset": {
-      "active": false,
-      "last_cost_day": "2026-06-28"
-    },
-    "job_appinstall_inapp_android_adview_7d_test_sgtt_asset": {
-      "active": false,
-      "last_cost_day": "2026-06-23"
-    },
-    "fb_growth_pty_app_android_install_app_pro_b2s_bau_082126_2025theme": {
-      "active": false,
-      "last_cost_day": "2026-09-03"
-    },
-    "asa_growth_pty_app_ios_install_search_pro_competitor_bau_100726_broad": {
-      "active": true,
-      "last_cost_day": "2026-11-29"
-    },
-    "fb_growth_pty_app_ios_install_app_pro_b2s_bau_100926_2026theme": {
-      "active": true,
-      "last_cost_day": "2026-11-29"
-    },
-    "digital_gds_appinstall_fb_test_retar_live_shortcut21": {
+    "digital_gds_appinstall_fb_test_retar_live10s_shortcut17": {
       "active": false,
       "last_cost_day": "2026-06-27"
     },
-    "gg_growth_pty_app_android_install_app_maxinstall_comparead_bau_1111226": {
+    "gg_growth_gds_app_android_install_app_maxinstall_reward_bau_082726": {
       "active": false,
-      "last_cost_day": "2026-11-16"
+      "last_cost_day": "2026-09-11"
     },
-    "fb_growth_pty_app_android_install_app_pro_thodia_bau_072126_VN_atc": {
+    "gg_growth_pty_app_iOS_install_app_inappactino_bau_100126_makelead": {
       "active": false,
-      "last_cost_day": "2026-08-31"
+      "last_cost_day": "2026-10-15"
     },
-    "fb_growth_pty_app_android_install_app_rtg_thodia_bau_072126_VN_atc": {
+    "fb_growth_pty_app_android_install_app_pro_b2s_bau_082126_hcmtargeting": {
       "active": false,
-      "last_cost_day": "2026-09-03"
+      "last_cost_day": "2026-08-25"
     },
-    "job_appinstall_inapp_android_adview_7d": {
-      "active": true,
-      "last_cost_day": "2026-11-29"
-    },
-    "job_appinstall_mass_android": {
-      "active": false,
-      "last_cost_day": "2026-09-03"
-    },
-    "digital_job_appinstall_fb_atc_web_visitor_l180d_040626": {
-      "active": false,
-      "last_cost_day": "2026-06-05"
-    },
-    "gg_growth_job_app_android_install_app_maxinstall_ngayhoivieclam_bau_210826": {
-      "active": false,
-      "last_cost_day": "2026-09-29"
-    },
-    "asa_growth_pty_sell_app_ios_install_search_pro_general_bau_090726": {
-      "active": true,
-      "last_cost_day": "2026-11-29"
-    },
-    "digital_gds_appinstall_fb_test_retar_live_shortcut18": {
-      "active": false,
-      "last_cost_day": "2026-06-27"
-    },
-    "digital_job_appinstall_fb_atc_livestream_shortcut3_broad": {
-      "active": false,
-      "last_cost_day": "2026-06-03"
-    },
-    "digital_pty_appinstall_fb_atc_web_visitor180d_kiemdinhphim_asset": {
+    "digital_pty_appinstall_fb_addtocart_kiemdinhphim_asset_broad": {
       "active": false,
       "last_cost_day": "2026-06-04"
     },
-    "asa_growth_job_app_ios_install_search_pro_general_bau_090326": {
-      "active": true,
-      "last_cost_day": "2026-11-29"
-    },
-    "asa_growth_veh_app_ios_install_search_pro_competitor_bau_090726": {
-      "active": true,
-      "last_cost_day": "2026-11-29"
-    },
-    "asa_growth_job_app_ios_install_search_pro_competitor_bau_090726": {
-      "active": true,
-      "last_cost_day": "2026-11-29"
-    },
-    "gg_growth_pty_app_android_install_app_maxinstall_comparead_bau_111126": {
-      "active": true,
-      "last_cost_day": "2026-11-29"
-    },
-    "gds_appinstall_inapp_android_adview_7d": {
-      "active": false,
-      "last_cost_day": "2026-08-21"
-    },
-    "gg_growth_pty_app_android_install_app_maxinstall_b2s_bau_080626_targeting": {
-      "active": true,
-      "last_cost_day": "2026-11-29"
-    },
-    "veh_appinstall_inapp_action_user_android_adview_7d": {
-      "active": false,
-      "last_cost_day": "2026-08-13"
-    },
-    "veh_appinstall_mass_android": {
-      "active": false,
-      "last_cost_day": "2026-08-13"
-    },
-    "digital_pty_appinstall_fb_atc_broad_040626": {
-      "active": false,
-      "last_cost_day": "2026-07-13"
-    },
-    "digital_gds_appinstall_fb_test_retar_live_shortcut10_060626": {
-      "active": false,
-      "last_cost_day": "2026-06-10"
-    },
-    "digital_pty_appinstall_fb_atc_web_visitor90d_kiemdinhphim_asset": {
-      "active": false,
-      "last_cost_day": "2026-06-04"
-    },
-    "asa_growth_gds_app_ios_install_search_pro_competitor_bau_090726": {
-      "active": true,
-      "last_cost_day": "2026-11-29"
-    },
-    "digital_gds_appinstall_fb_test_retar_live10s_shortcut21": {
-      "active": false,
-      "last_cost_day": "2026-06-27"
-    },
-    "digital_gds_appinstall_fb_test_retar_live_shortcut20": {
-      "active": false,
-      "last_cost_day": "2026-06-27"
-    },
-    "gg_growth_pty_app_android_install_app_maxinstall_thodia_bau_072126_HCM": {
-      "active": false,
-      "last_cost_day": "2026-08-31"
-    },
-    "digital_gds_appinstall_fb_test_retar_live_shortcut13_110626": {
-      "active": false,
-      "last_cost_day": "2026-06-18"
-    },
-    "digital_pty_appinstall_fb_addtocart_kiemdinhphim_asset": {
-      "active": false,
-      "last_cost_day": "2026-06-04"
-    },
-    "digital_gds_appinstall_fb_test_retar_live10s_shortcut19": {
-      "active": false,
-      "last_cost_day": "2026-06-27"
-    },
-    "gg_growth_pty_app_android_install_app_maxinstall_thodia_bau_080526_HCM_targeting": {
-      "active": false,
-      "last_cost_day": "2026-08-13"
-    },
-    "pty_appinstall_mass_android_b2s_0726": {
+    "fb_growth_pty_app_android_install_app_pro_b2s_bau_082126_hcm_adview": {
       "active": false,
       "last_cost_day": "2026-09-03"
     },
@@ -147507,13 +148031,21 @@
       "active": false,
       "last_cost_day": "2026-07-12"
     },
-    "digital_pty_appinstall_fb_atc_b2s_0726": {
-      "active": false,
-      "last_cost_day": "2026-08-05"
-    },
     "digital_pty_appinstall_fb_test_retar_live_shortcut9_060626": {
       "active": false,
       "last_cost_day": "2026-06-16"
+    },
+    "gg_growth_pty_app_android_install_app_maxinstall_thodia_bau_080526_HCM_targeting": {
+      "active": false,
+      "last_cost_day": "2026-08-13"
+    },
+    "pty_appinstall_mass_android_b2s_0726": {
+      "active": false,
+      "last_cost_day": "2026-09-03"
+    },
+    "digital_pty_appinstall_fb_atc_b2s_0726": {
+      "active": false,
+      "last_cost_day": "2026-08-05"
     },
     "fb_growth_gds_app_android_install_app_pro_voucher_bau_082726": {
       "active": false,
@@ -147521,115 +148053,47 @@
     },
     "gg_growth_job_app_ios_install_app_inappaction_general_bau_100126_makelead30d": {
       "active": true,
-      "last_cost_day": "2026-11-29"
+      "last_cost_day": "2026-11-30"
     },
     "gg_growth_job_app_ios_install_app_inappaction_general_bau_100126_viewitem": {
       "active": false,
       "last_cost_day": "2026-10-06"
     },
-    "veh_appinstall_inapp_action_user_android_make_lead_30d": {
+    "gds_appinstall_mass_android": {
       "active": false,
       "last_cost_day": "2026-08-17"
     },
-    "digital_pty_appinstall_fb_addtocart_kiemdinhphim_asset_broad": {
-      "active": false,
-      "last_cost_day": "2026-06-04"
-    },
-    "fb_growth_pty_app_android_install_app_pro_b2s_bau_082126_hcm_adview": {
-      "active": false,
-      "last_cost_day": "2026-09-03"
-    },
-    "gg_growth_gds_app_android_install_app_maxinstall_reward_bau_082726": {
-      "active": false,
-      "last_cost_day": "2026-09-11"
-    },
-    "digital_gds_appinstall_fb_test_retar_live10s_shortcut17": {
-      "active": false,
-      "last_cost_day": "2026-06-27"
-    },
-    "gg_growth_pty_app_iOS_install_app_inappactino_bau_100126_makelead": {
-      "active": false,
-      "last_cost_day": "2026-10-15"
-    },
-    "fb_growth_pty_app_android_install_app_pro_b2s_bau_082126_hcmtargeting": {
-      "active": false,
-      "last_cost_day": "2026-08-25"
-    },
-    "gg_growth_gds_app_android_install_app_maxinstall_b2s_bau_073126": {
-      "active": false,
-      "last_cost_day": "2026-08-13"
-    },
-    "pty_appinstall_inapp_action_user_android_view_item_list": {
-      "active": false,
-      "last_cost_day": "2026-11-10"
-    },
-    "digital_job_appinstall_fb_atc_broad_040626": {
-      "active": false,
-      "last_cost_day": "2026-06-05"
-    },
-    "digital_job_appinstall_fb_atc_livestream_shortcut2_broad": {
-      "active": false,
-      "last_cost_day": "2026-06-05"
-    },
-    "digital_job_appinstall_fb_atc_worldcup_asset_broad": {
-      "active": false,
-      "last_cost_day": "2026-06-03"
-    },
-    "fb_growth_pty_app_android_install_app_pro_thodia_bau_082426_HCM_atc_targeting_promoscheme": {
-      "active": false,
-      "last_cost_day": "2026-09-03"
-    },
-    "asa_growth_pty_app_ios_install_search_pro_competitor_bau_082126": {
+    "pty_appinstall_inapp_action_user_android_make_lead_30d": {
       "active": true,
-      "last_cost_day": "2026-11-29"
-    },
-    "asa_growth_gds_app_ios_install_search_pro_general_bau_100726_broad": {
-      "active": false,
-      "last_cost_day": "2026-10-20"
-    },
-    "gg_growth_gds_app_iOS_install_app_inappaction_mobile_test_100126_makelead": {
-      "active": false,
-      "last_cost_day": "2026-10-28"
-    },
-    "fb_growth_gds_app_android_install_app_pro_voucher_bau_092226_atc": {
-      "active": false,
-      "last_cost_day": "2026-09-27"
-    },
-    "asa_growth_gds_app_ios_install_searchtab_pro_n/a_bau_111026": {
-      "active": true,
-      "last_cost_day": "2026-11-29"
+      "last_cost_day": "2026-11-30"
     },
     "fb_growth_pty_app_android_install_app_pro_b2s_bau_072126_2026theme": {
       "active": false,
       "last_cost_day": "2026-09-30"
     },
-    "gds_appinstall_mass_android": {
+    "digital_gds_appinstall_fb_test_retar_live_shortcut17": {
       "active": false,
-      "last_cost_day": "2026-08-17"
-    },
-    "gg_growth_veh_all_N/A_install_app_maxconv_b2s_bau_80626_targeting": {
-      "active": false,
-      "last_cost_day": "2026-08-13"
-    },
-    "pty_appinstall_inapp_action_user_android_make_lead_30d": {
-      "active": true,
-      "last_cost_day": "2026-11-29"
+      "last_cost_day": "2026-06-27"
     },
     "gg_growth_pty_app_android_install_app_maxinstall_b2s_bau_082126_hcm_targeting": {
       "active": false,
       "last_cost_day": "2026-09-24"
     },
-    "gg_growth_pty_app_android_install_app_maxinstall_k\u0111p_bau_090126_vn": {
-      "active": false,
-      "last_cost_day": "2026-09-15"
-    },
     "asa_growth_gds_app_ios_install_search_pro_general_bau_082126": {
       "active": true,
-      "last_cost_day": "2026-11-29"
+      "last_cost_day": "2026-11-30"
     },
     "asa_growth_veh_app_ios_install_search_pro_general_bau_091126_broad": {
       "active": true,
-      "last_cost_day": "2026-11-29"
+      "last_cost_day": "2026-11-30"
+    },
+    "gg_growth_veh_all_N/A_install_app_maxconv_b2s_bau_80626_targeting": {
+      "active": false,
+      "last_cost_day": "2026-08-13"
+    },
+    "gg_growth_pty_app_android_install_app_maxinstall_k\u0111p_bau_090126_vn": {
+      "active": false,
+      "last_cost_day": "2026-09-15"
     },
     "fb_growth_gds_app_ios_install_app_pro_trendy_test_091426_creative_vc": {
       "active": false,
@@ -147639,9 +148103,141 @@
       "active": false,
       "last_cost_day": "2026-10-20"
     },
-    "digital_gds_appinstall_fb_test_retar_live_shortcut17": {
+    "asa_growth_job_app_ios_install_search_pro_competitor_bau_090726": {
+      "active": true,
+      "last_cost_day": "2026-11-30"
+    },
+    "asa_growth_job_app_ios_install_search_pro_general_bau_090326": {
+      "active": true,
+      "last_cost_day": "2026-11-30"
+    },
+    "asa_growth_veh_app_ios_install_search_pro_competitor_bau_090726": {
+      "active": true,
+      "last_cost_day": "2026-11-30"
+    },
+    "gg_growth_pty_app_android_install_app_maxinstall_comparead_bau_111126": {
+      "active": true,
+      "last_cost_day": "2026-11-30"
+    },
+    "digital_pty_appinstall_fb_atc_web_visitor180d_kiemdinhphim_asset": {
+      "active": false,
+      "last_cost_day": "2026-06-04"
+    },
+    "pty_appinstall_inapp_action_user_android_view_item_list": {
+      "active": false,
+      "last_cost_day": "2026-11-10"
+    },
+    "gg_growth_gds_app_android_install_app_maxinstall_b2s_bau_073126": {
+      "active": false,
+      "last_cost_day": "2026-08-13"
+    },
+    "fb_growth_pty_app_android_install_app_pro_thodia_bau_082426_HCM_atc_targeting_promoscheme": {
+      "active": false,
+      "last_cost_day": "2026-09-03"
+    },
+    "asa_growth_gds_app_ios_install_searchtab_pro_n/a_bau_111026": {
+      "active": true,
+      "last_cost_day": "2026-11-30"
+    },
+    "asa_growth_pty_app_ios_install_search_pro_competitor_bau_082126": {
+      "active": true,
+      "last_cost_day": "2026-11-30"
+    },
+    "gg_growth_gds_app_iOS_install_app_inappaction_mobile_test_100126_makelead": {
+      "active": false,
+      "last_cost_day": "2026-10-28"
+    },
+    "digital_job_appinstall_fb_atc_broad_040626": {
+      "active": false,
+      "last_cost_day": "2026-06-05"
+    },
+    "digital_job_appinstall_fb_atc_livestream_shortcut2_broad": {
+      "active": false,
+      "last_cost_day": "2026-06-05"
+    },
+    "asa_growth_gds_app_ios_install_search_pro_general_bau_100726_broad": {
+      "active": false,
+      "last_cost_day": "2026-10-20"
+    },
+    "fb_growth_gds_app_android_install_app_pro_voucher_bau_092226_atc": {
+      "active": false,
+      "last_cost_day": "2026-09-27"
+    },
+    "digital_pty_appinstall_fb_atc_web_visitor_l180d_040626": {
+      "active": false,
+      "last_cost_day": "2026-07-13"
+    },
+    "digital_pty_appinstall_fb_test_retar_live_shortcut8_060626": {
+      "active": false,
+      "last_cost_day": "2026-06-16"
+    },
+    "pty_appinstall_mass_android": {
+      "active": false,
+      "last_cost_day": "2026-09-29"
+    },
+    "gg_growth_pty_app_android_install_app_maxinstall_b2s_bau_072226_2026theme": {
+      "active": false,
+      "last_cost_day": "2026-08-26"
+    },
+    "digital_gds_appinstall_fb_test_retar_live10s_shortcut18": {
       "active": false,
       "last_cost_day": "2026-06-27"
+    },
+    "digital_gds_appinstall_fb_test_retar_live10s_shortcut20": {
+      "active": false,
+      "last_cost_day": "2026-06-27"
+    },
+    "digital_gds_appinstall_fb_test_retar_live_shortcut19": {
+      "active": false,
+      "last_cost_day": "2026-06-27"
+    },
+    "digital_gds_appinstall_fb_test_retar_live_shortcut23": {
+      "active": false,
+      "last_cost_day": "2026-06-29"
+    },
+    "asa_growth_job_app_ios_install_search_pro_competitor_bau_091626_broad": {
+      "active": true,
+      "last_cost_day": "2026-11-30"
+    },
+    "asa_growth_veh_app_ios_install_search_pro_general_bau_090726": {
+      "active": true,
+      "last_cost_day": "2026-11-30"
+    },
+    "gg_growth_pty_app_ios_install_app_maxinstall_b2s_bau_100226_targeting": {
+      "active": true,
+      "last_cost_day": "2026-11-30"
+    },
+    "fb_growth_pty_app_android_install_app_pro_k\u0111p_bau_090126": {
+      "active": false,
+      "last_cost_day": "2026-09-14"
+    },
+    "digital_job_appinstall_fb_atc_livestream_shortcut5_broad": {
+      "active": false,
+      "last_cost_day": "2026-06-05"
+    },
+    "fb_growth_pty_app_android_install_app_pro_k\u0111p_bau_091426_atc": {
+      "active": false,
+      "last_cost_day": "2026-09-18"
+    },
+    "digital_gds_appinstall_fb_test_retar_live_shortcut13_110626": {
+      "active": false,
+      "last_cost_day": "2026-06-18"
+    },
+    "gg_growth_pty_app_android_install_app_maxinstall_thodia_bau_072126_HCM": {
+      "active": false,
+      "last_cost_day": "2026-08-31"
+    },
+    "digital_gds_appinstall_fb_test_retar_live10s_shortcut19": {
+      "active": false,
+      "last_cost_day": "2026-06-27"
+    },
+    "digital_pty_appinstall_fb_addtocart_kiemdinhphim_asset": {
+      "active": false,
+      "last_cost_day": "2026-06-04"
+    },
+    "digital_gds_appinstall_fb_test_retar_live_shortcut15_110626": {
+      "active": false,
+      "last_cost_day": "2026-06-18"
     },
     "fb_growth_pty_app_android_install_app_pro_b2s_bau_072126_2026theme_targeting": {
       "active": false,
@@ -147659,13 +148255,9 @@
       "active": false,
       "last_cost_day": "2026-07-03"
     },
-    "digital_gds_appinstall_fb_test_retar_live_shortcut15_110626": {
+    "digital_gds_appinstall_fb_test_retar_live_shortcut22": {
       "active": false,
-      "last_cost_day": "2026-06-18"
-    },
-    "digital_job_appinstall_fb_atc_livestream_shortcut6_broad": {
-      "active": false,
-      "last_cost_day": "2026-06-03"
+      "last_cost_day": "2026-06-29"
     },
     "fb_growth_gds_app_android_install_app_pro_trendy_test_082326_creative_testing": {
       "active": false,
@@ -147673,86 +148265,26 @@
     },
     "asa_growth_pty_let_app_ios_install_search_pro_general_bau_082126": {
       "active": true,
-      "last_cost_day": "2026-11-29"
+      "last_cost_day": "2026-11-30"
     },
     "fb_growth_gds_app_ios_install_app_pro_trendy_test_090426_creative_atc": {
       "active": true,
-      "last_cost_day": "2026-11-29"
+      "last_cost_day": "2026-11-30"
+    },
+    "gg_growth_pty_app_ios_install_app_maxinstall_comparead_bau_111126": {
+      "active": true,
+      "last_cost_day": "2026-11-30"
     },
     "asa_growth_pty_let_app_ios_install_search_pro_general_bau_101426_house": {
       "active": false,
       "last_cost_day": "2026-11-22"
     },
-    "digital_gds_appinstall_fb_test_retar_live_shortcut22": {
-      "active": false,
-      "last_cost_day": "2026-06-29"
-    },
-    "gg_growth_pty_app_ios_install_app_maxinstall_comparead_bau_111126": {
-      "active": true,
-      "last_cost_day": "2026-11-29"
-    },
     "asa_growth_gds_app_ios_install_PDPpage_pro_similarcate_bau_111026": {
       "active": false,
       "last_cost_day": "2026-11-17"
-    },
-    "gg_growth_pty_app_android_install_app_maxinstall_b2s_bau_072226_2026theme": {
-      "active": false,
-      "last_cost_day": "2026-08-26"
-    },
-    "pty_appinstall_mass_android": {
-      "active": false,
-      "last_cost_day": "2026-09-29"
-    },
-    "digital_pty_appinstall_fb_atc_web_visitor_l180d_040626": {
-      "active": false,
-      "last_cost_day": "2026-07-13"
-    },
-    "digital_job_appinstall_fb_atc_livestream_shortcut5_broad": {
-      "active": false,
-      "last_cost_day": "2026-06-05"
-    },
-    "digital_pty_appinstall_fb_test_retar_live_shortcut8_060626": {
-      "active": false,
-      "last_cost_day": "2026-06-16"
-    },
-    "fb_growth_pty_app_android_install_app_pro_k\u0111p_bau_090126": {
-      "active": false,
-      "last_cost_day": "2026-09-14"
-    },
-    "asa_growth_job_app_ios_install_search_pro_competitor_bau_091626_broad": {
-      "active": true,
-      "last_cost_day": "2026-11-29"
-    },
-    "asa_growth_veh_app_ios_install_search_pro_general_bau_090726": {
-      "active": true,
-      "last_cost_day": "2026-11-29"
-    },
-    "gg_growth_pty_app_ios_install_app_maxinstall_b2s_bau_100226_targeting": {
-      "active": true,
-      "last_cost_day": "2026-11-29"
-    },
-    "digital_gds_appinstall_fb_test_retar_live_shortcut23": {
-      "active": false,
-      "last_cost_day": "2026-06-29"
-    },
-    "digital_gds_appinstall_fb_test_retar_live10s_shortcut18": {
-      "active": false,
-      "last_cost_day": "2026-06-27"
-    },
-    "digital_gds_appinstall_fb_test_retar_live10s_shortcut20": {
-      "active": false,
-      "last_cost_day": "2026-06-27"
-    },
-    "digital_gds_appinstall_fb_test_retar_live_shortcut19": {
-      "active": false,
-      "last_cost_day": "2026-06-27"
-    },
-    "fb_growth_pty_app_android_install_app_pro_k\u0111p_bau_091426_atc": {
-      "active": false,
-      "last_cost_day": "2026-09-18"
     }
   },
-  "camp_status_asof": "2026-11-29",
+  "camp_status_asof": "2026-11-30",
   "month_cover": {
     "Jan 2026": {
       "through": "2026-01-31",
@@ -147815,20 +148347,20 @@
       "elapsed": 1.0
     },
     "Nov 2026": {
-      "through": "2026-11-29",
-      "days": 29,
+      "through": "2026-11-30",
+      "days": 30,
       "days_in_month": 30,
-      "elapsed": 0.9667
+      "elapsed": 1.0
     }
   },
   "maturity": {
     "act.d1": {
-      "through": "2026-11-28",
+      "through": "2026-11-29",
       "stale": false,
       "gaps": []
     },
     "act.d7": {
-      "through": "2026-11-22",
+      "through": "2026-11-23",
       "stale": false,
       "gaps": [
         "2026-07-07",
@@ -147836,7 +148368,7 @@
       ]
     },
     "act.lead7": {
-      "through": "2026-11-22",
+      "through": "2026-11-23",
       "stale": false,
       "gaps": []
     },
@@ -147882,54 +148414,22 @@
       ]
     },
     "ret90.d1": {
-      "through": "2026-11-28",
+      "through": "2026-11-29",
       "stale": false,
       "gaps": []
     },
     "ret90.d7": {
-      "through": "2026-11-22",
+      "through": "2026-11-23",
       "stale": false,
       "gaps": []
     },
     "ret90.m1": {
-      "through": "2026-10-29",
+      "through": "2026-10-30",
       "stale": false,
       "gaps": []
     }
   },
   "daily_activation": [
-    {
-      "date": "2026-09-01",
-      "channel": "Direct",
-      "new_users": 4835,
-      "adview_activated": 1267,
-      "lead_activated": 1164,
-      "save_activated": 449
-    },
-    {
-      "date": "2026-09-01",
-      "channel": "Growth",
-      "new_users": 3341,
-      "adview_activated": 614,
-      "lead_activated": 569,
-      "save_activated": 248
-    },
-    {
-      "date": "2026-09-01",
-      "channel": "Organic Search",
-      "new_users": 1543,
-      "adview_activated": 335,
-      "lead_activated": 343,
-      "save_activated": 106
-    },
-    {
-      "date": "2026-09-01",
-      "channel": "Total",
-      "new_users": 10327,
-      "adview_activated": 2310,
-      "lead_activated": 2178,
-      "save_activated": 854
-    },
     {
       "date": "2026-09-02",
       "channel": "Direct",
@@ -150590,193 +151090,225 @@
       "date": "2026-11-24",
       "channel": "Direct",
       "new_users": 4091,
-      "adview_activated": 1145,
-      "lead_activated": 979,
+      "adview_activated": 1190,
+      "lead_activated": 1009,
       "save_activated": 399
     },
     {
       "date": "2026-11-24",
       "channel": "Growth",
       "new_users": 2658,
-      "adview_activated": 665,
-      "lead_activated": 635,
+      "adview_activated": 683,
+      "lead_activated": 650,
       "save_activated": 280
     },
     {
       "date": "2026-11-24",
       "channel": "Organic Search",
       "new_users": 1442,
-      "adview_activated": 380,
-      "lead_activated": 380,
+      "adview_activated": 396,
+      "lead_activated": 391,
       "save_activated": 104
     },
     {
       "date": "2026-11-24",
       "channel": "Total",
       "new_users": 8342,
-      "adview_activated": 2207,
-      "lead_activated": 2017,
+      "adview_activated": 2289,
+      "lead_activated": 2074,
       "save_activated": 803
     },
     {
       "date": "2026-11-25",
       "channel": "Direct",
       "new_users": 4158,
-      "adview_activated": 1140,
-      "lead_activated": 1048,
+      "adview_activated": 1194,
+      "lead_activated": 1081,
       "save_activated": 440
     },
     {
       "date": "2026-11-25",
       "channel": "Growth",
       "new_users": 2766,
-      "adview_activated": 747,
-      "lead_activated": 693,
+      "adview_activated": 789,
+      "lead_activated": 709,
       "save_activated": 280
     },
     {
       "date": "2026-11-25",
       "channel": "Organic Search",
       "new_users": 1358,
-      "adview_activated": 315,
-      "lead_activated": 302,
+      "adview_activated": 336,
+      "lead_activated": 316,
       "save_activated": 118
     },
     {
       "date": "2026-11-25",
       "channel": "Total",
       "new_users": 8439,
-      "adview_activated": 2221,
-      "lead_activated": 2059,
+      "adview_activated": 2340,
+      "lead_activated": 2123,
       "save_activated": 862
     },
     {
       "date": "2026-11-26",
       "channel": "Direct",
       "new_users": 3836,
-      "adview_activated": 1012,
-      "lead_activated": 907,
+      "adview_activated": 1068,
+      "lead_activated": 945,
       "save_activated": 407
     },
     {
       "date": "2026-11-26",
       "channel": "Growth",
       "new_users": 2667,
-      "adview_activated": 672,
-      "lead_activated": 628,
+      "adview_activated": 720,
+      "lead_activated": 661,
       "save_activated": 274
     },
     {
       "date": "2026-11-26",
       "channel": "Organic Search",
       "new_users": 1416,
-      "adview_activated": 304,
-      "lead_activated": 310,
+      "adview_activated": 324,
+      "lead_activated": 331,
       "save_activated": 114
     },
     {
       "date": "2026-11-26",
       "channel": "Total",
       "new_users": 8070,
-      "adview_activated": 2007,
-      "lead_activated": 1867,
+      "adview_activated": 2134,
+      "lead_activated": 1959,
       "save_activated": 813
     },
     {
       "date": "2026-11-27",
       "channel": "Direct",
       "new_users": 4089,
-      "adview_activated": 875,
-      "lead_activated": 826,
+      "adview_activated": 953,
+      "lead_activated": 890,
       "save_activated": 383
     },
     {
       "date": "2026-11-27",
       "channel": "Growth",
       "new_users": 2430,
-      "adview_activated": 568,
-      "lead_activated": 563,
+      "adview_activated": 608,
+      "lead_activated": 588,
       "save_activated": 251
     },
     {
       "date": "2026-11-27",
       "channel": "Organic Search",
       "new_users": 1395,
-      "adview_activated": 246,
-      "lead_activated": 260,
+      "adview_activated": 271,
+      "lead_activated": 284,
       "save_activated": 102
     },
     {
       "date": "2026-11-27",
       "channel": "Total",
       "new_users": 8061,
-      "adview_activated": 1707,
-      "lead_activated": 1671,
+      "adview_activated": 1853,
+      "lead_activated": 1786,
       "save_activated": 761
     },
     {
       "date": "2026-11-28",
       "channel": "Direct",
       "new_users": 3619,
-      "adview_activated": 731,
-      "lead_activated": 690,
+      "adview_activated": 840,
+      "lead_activated": 753,
       "save_activated": 352
     },
     {
       "date": "2026-11-28",
       "channel": "Growth",
       "new_users": 2847,
-      "adview_activated": 584,
-      "lead_activated": 626,
+      "adview_activated": 675,
+      "lead_activated": 693,
       "save_activated": 301
     },
     {
       "date": "2026-11-28",
       "channel": "Organic Search",
       "new_users": 1346,
-      "adview_activated": 214,
-      "lead_activated": 256,
+      "adview_activated": 258,
+      "lead_activated": 280,
       "save_activated": 112
     },
     {
       "date": "2026-11-28",
       "channel": "Total",
       "new_users": 7956,
-      "adview_activated": 1544,
-      "lead_activated": 1595,
+      "adview_activated": 1790,
+      "lead_activated": 1750,
       "save_activated": 793
     },
     {
       "date": "2026-11-29",
       "channel": "Direct",
       "new_users": 3817,
-      "adview_activated": 593,
-      "lead_activated": 612,
+      "adview_activated": 812,
+      "lead_activated": 767,
       "save_activated": 393
     },
     {
       "date": "2026-11-29",
       "channel": "Growth",
       "new_users": 2838,
-      "adview_activated": 471,
-      "lead_activated": 516,
+      "adview_activated": 642,
+      "lead_activated": 633,
       "save_activated": 310
     },
     {
       "date": "2026-11-29",
       "channel": "Organic Search",
       "new_users": 1508,
-      "adview_activated": 180,
-      "lead_activated": 234,
+      "adview_activated": 256,
+      "lead_activated": 291,
       "save_activated": 145
     },
     {
       "date": "2026-11-29",
       "channel": "Total",
       "new_users": 8332,
-      "adview_activated": 1260,
-      "lead_activated": 1378,
+      "adview_activated": 1730,
+      "lead_activated": 1715,
       "save_activated": 881
+    },
+    {
+      "date": "2026-11-30",
+      "channel": "Direct",
+      "new_users": 4072,
+      "adview_activated": 644,
+      "lead_activated": 718,
+      "save_activated": 424
+    },
+    {
+      "date": "2026-11-30",
+      "channel": "Growth",
+      "new_users": 2852,
+      "adview_activated": 453,
+      "lead_activated": 528,
+      "save_activated": 344
+    },
+    {
+      "date": "2026-11-30",
+      "channel": "Organic Search",
+      "new_users": 1469,
+      "adview_activated": 154,
+      "lead_activated": 217,
+      "save_activated": 137
+    },
+    {
+      "date": "2026-11-30",
+      "channel": "Total",
+      "new_users": 8548,
+      "adview_activated": 1268,
+      "lead_activated": 1476,
+      "save_activated": 930
     }
   ]
 }
