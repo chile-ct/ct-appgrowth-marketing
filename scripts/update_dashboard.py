@@ -741,6 +741,32 @@ GROWTH_ACCOUNTS = {
     'chotot_app_job':    'GG',
     'chotot_growth_new': 'GG',
 }
+
+# The same accounts under the naming scheme raw_total switched to on 2026-12-07:
+# Chotot_pty_app -> Meta_App_pty, Chotot_app_job -> Google_App_job, and so on,
+# one account per vertical instead of the old mixed scheme. Nobody told the
+# script, so for 14 days every FB and GG row fell through GROWTH_ACCOUNTS.get()
+# as an unknown account and was dropped: Dec cost read 170.9M VND (Apple only,
+# which comes from Airbridge and was never affected) against ~390M actually
+# spent, and because last_day below is what month_cover.through is built from,
+# the whole dashboard went on claiming "data to 06/12" while BigQuery had
+# everything through the 19th.
+#
+# Matched by prefix, not by the full name, so the next vertical someone opens
+# (Meta_App_veh, Google_App_veh) is picked up without another code change —
+# the suffix is only ever the vertical, and the vertical is read from the
+# sheet's own column, not from here. No row dated before 2026-12-07 uses these
+# prefixes, so history is untouched.
+GROWTH_ACCOUNT_PREFIXES = (
+    ('meta_app',   'FB'),
+    ('google_app', 'GG'),
+)
+
+# Accounts that are SUPPOSED to fall through the two maps above, so the
+# unmapped-account warning at the end of fetch_camp_cost() stays quiet about
+# them: Apple's cost comes from Airbridge (fetch_apple_camp_cost), not here.
+KNOWN_NON_SHEET_PREFIXES = ('apple_ads',)
+
 SHEET_PHASES = {'install', 'activate'}
 
 # ChatGPT Ads, added 2026-11-02 on Duyen's ask ("update thêm channel chat gpt
@@ -864,6 +890,7 @@ def fetch_camp_cost():
     """
     agg, seen, bad_dates = {}, 0, 0
     last_day, daily = {}, {}
+    unmapped = {}
     for row in _sheet_csv(SHEET_GID)[1:]:  # [1:] drops the header row
         # Columns N onward hold an unrelated account_name/channel lookup block,
         # so hard-stop at column M.
@@ -872,7 +899,13 @@ def fetch_camp_cost():
         phase, vertical = row[10].strip().lower(), row[11].strip().lower()
         if not date_s or not camp:
             continue
-        channel = GROWTH_ACCOUNTS.get(account.lower())
+        acct_key = account.lower()
+        channel = GROWTH_ACCOUNTS.get(acct_key)
+        if channel is None:
+            for _pfx, _ch in GROWTH_ACCOUNT_PREFIXES:
+                if acct_key.startswith(_pfx):
+                    channel = _ch
+                    break
         # ChatGPT Ads is matched on the campaign name, not the account name —
         # see GPT_CAMPAIGN_PREFIX. The phase column is also allowed to be blank
         # for these rows: it is a brand-new entry habit, and dropping the row
@@ -881,7 +914,24 @@ def fetch_camp_cost():
         if channel is None and camp.lower().startswith(GPT_CAMPAIGN_PREFIX):
             channel, phase = 'GPT', (phase or 'install')
             vertical = vertical or _camp_vertical(camp.lower())
-        if channel is None or phase not in SHEET_PHASES:
+        if channel is None:
+            # Remember it instead of dropping it silently. An account this
+            # script does not know is either a channel it does not cover yet
+            # (TikTok, as of 2026-12-17) or a rename of one it does — and the
+            # rename case is the one that cost 14 days of December cost, with
+            # nothing in the log to show for it.
+            unmapped.setdefault(acct_key, {'cost': 0.0, 'last': None})
+            unmapped[acct_key]['cost'] += _sheet_num(row[6])
+            try:
+                _m, _d, _y = (int(x) for x in date_s.split('/'))
+                _seen_on = datetime.date(_y, _m, _d)
+            except (ValueError, TypeError):
+                _seen_on = None
+            if _seen_on and (unmapped[acct_key]['last'] is None
+                             or _seen_on > unmapped[acct_key]['last']):
+                unmapped[acct_key]['last'] = _seen_on
+            continue
+        if phase not in SHEET_PHASES:
             continue
         try:
             mth, dy, yr = (int(x) for x in date_s.split('/'))  # M/D/YYYY
@@ -915,6 +965,18 @@ def fetch_camp_cost():
     if bad_dates:
         print(f"  Sheet: {bad_dates} rows with unparseable dates skipped")
     print(f"  Sheet: {seen} growth rows -> {len(agg)} campaign-months")
+    _loud = sorted(
+        ((a, v) for a, v in unmapped.items()
+         if v['cost'] > 0 and v['last'] is not None
+         and (today - v['last']).days <= 30
+         and not a.startswith(KNOWN_NON_SHEET_PREFIXES)),
+        key=lambda kv: -kv[1]['cost'])
+    for _a, _v in _loud:
+        print("  Sheet: account %r is NOT in GROWTH_ACCOUNTS/"
+              "GROWTH_ACCOUNT_PREFIXES — %s VND of spend through %s is being "
+              "left out of every cost figure. Add it, or confirm it is not "
+              "Growth-team App spend."
+              % (_a, f"{_v['cost']:,.0f}", _v['last']))
     return agg, last_day, daily
 
 
