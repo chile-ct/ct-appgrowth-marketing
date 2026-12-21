@@ -1177,7 +1177,7 @@ TIKTOK_CAMPAIGN_PREFIX = 'tiktok_growth_'
 TIKTOK_APP_SEGMENT = '_app_'
 
 
-def fetch_tiktok_camp_install():
+def fetch_tiktok_camp_install(since):
     """TikTok Ads install (and active days) from Airbridge.
 
     Same split as ChatGPT Ads, for a different reason: there the platform
@@ -1189,7 +1189,25 @@ def fetch_tiktok_camp_install():
     Returns (agg, daily) in fetch_camp_cost()'s shape with cost pinned to 0.0;
     the caller adds the sheet's cost on top. See fetch_gpt_camp_install() for
     what `daily` is for.
+
+    `since` is the first of the earliest month the sheet has TikTok cost for,
+    and nothing before it is read. Airbridge has been attributing Growth's
+    TikTok App campaigns since well before anyone started typing their spend
+    into raw_total — tiktok_growth_pty_app_ios_..._bau_093026 in October (826
+    installs), _app_let_room_bau_191126 in November (1,314) — and the first
+    run after this channel went in put both into section 6 with their installs
+    and no cost at all, which is not a neutral omission: it walked October's
+    blended CPI from 11,334 down to 11,162 and November's from 9,066 to 8,899,
+    both in the direction that flatters. A month enters this section when its
+    cost does. Backfill those months in the sheet and they appear on their own,
+    with the number that makes them honest.
+
+    Returns empty when the sheet has no TikTok cost at all (since is None).
     """
+    if since is None:
+        print("  Airbridge (TikTok Ads): no TikTok_App_* cost in raw_total yet "
+              "— skipped, so no install lands without the spend beside it.")
+        return {}, {}
     rows = run(f"""
     SELECT event_date, campaign,
            GREATEST(SUM(app_installs_metric),
@@ -1198,7 +1216,7 @@ def fetch_tiktok_camp_install():
     WHERE channel = '{TIKTOK_CHANNEL}'
       AND STARTS_WITH(campaign, '{TIKTOK_CAMPAIGN_PREFIX}')
       AND STRPOS(campaign, '{TIKTOK_APP_SEGMENT}') > 0
-      AND event_date >= '2026-01-01'
+      AND event_date >= '{since}'
     GROUP BY 1, 2
     """)
     agg, daily = {}, {}
@@ -1418,7 +1436,10 @@ try:
     # with update(). See merge_airbridge_install().
     gpt_agg, gpt_daily = fetch_gpt_camp_install()
     merge_airbridge_install(sheet_agg, sheet_daily_cost, gpt_agg, gpt_daily)
-    tik_agg, tik_daily = fetch_tiktok_camp_install()
+    # Scoped to the months the sheet actually costs — see the docstring.
+    tik_from = min((m for (m, _c), e in sheet_agg.items()
+                    if e['channel'] == 'TIK' and e['cost'] > 0), default=None)
+    tik_agg, tik_daily = fetch_tiktok_camp_install(tik_from)
     merge_airbridge_install(sheet_agg, sheet_daily_cost, tik_agg, tik_daily)
     for _ch, _ab_agg, _rows_hint in (
             ('GPT', gpt_agg, 'gpt_growth_*'),
