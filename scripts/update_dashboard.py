@@ -760,7 +760,25 @@ GROWTH_ACCOUNTS = {
 GROWTH_ACCOUNT_PREFIXES = (
     ('meta_app',   'FB'),
     ('google_app', 'GG'),
+    # TikTok Ads, live since 2026-12-17 (TikTok_App_pty, TikTok_App_job),
+    # folded into Growth on Duyen's call 2026-12-21: "Có gom vào, install lấy
+    # từ airbridge". Cost is typed into raw_total daily like FB/GG; install
+    # comes from Airbridge — see TIKTOK_CAMPAIGN_PREFIX.
+    ('tiktok_app', 'TIK'),
 )
+
+# Channels kept OUT of fetch_camp_cost()'s last_day, which feeds sheet_max —
+# the cap that stops the BigQuery activation/lead queries running ahead of the
+# cost the sheet has actually recorded.
+#
+# GPT: spend is entered from a monthly screenshot, so one row dated at the end
+# of the month would drag the cap forward for every other campaign and reopen
+# the 2026-08-10 bug (leads counted for days with no matching cost).
+# TIK: entered daily alongside FB/GG, but the channel is four days old and its
+# entry habit is not proven yet. Leaving it out costs nothing (the cap simply
+# stays where FB/GG put it) and a wrong cap is expensive, so it stays out until
+# TikTok has a month of entries behind it.
+SHEET_LAST_DAY_EXEMPT = {'GPT', 'TIK'}
 
 # Accounts that are SUPPOSED to fall through the two maps above, so the
 # unmapped-account warning at the end of fetch_camp_cost() stays quiet about
@@ -941,14 +959,9 @@ def fetch_camp_cost():
             bad_dates += 1
             continue
         seen += 1
-        # GPT rows are kept out of last_day for the same reason Apple's are
-        # dropped by the caller: last_day feeds sheet_max, the cap that stops
-        # the BigQuery lead/activation queries running ahead of the sheet's
-        # cost. ChatGPT spend is entered from a monthly screenshot, not daily
-        # like FB/GG, so a single row dated at the end of the month would drag
-        # that cap forward for every other campaign too and reopen the bug
-        # fixed 2026-08-10 (leads counted for days with no matching cost).
-        if channel != 'GPT':
+        # Some channels are kept out of last_day for the same reason Apple's
+        # row is dropped by the caller — see SHEET_LAST_DAY_EXEMPT.
+        if channel not in SHEET_LAST_DAY_EXEMPT:
             prev = last_day.get(m_date)
             if prev is None or d_date > prev:
                 last_day[m_date] = d_date
@@ -1142,6 +1155,99 @@ def fetch_gpt_camp_install():
     return agg, daily
 
 
+# TikTok Ads. Airbridge's own channel string is a plain 'tiktok' (confirmed
+# 2026-12-21). The sibling values tiktok_chotot / tiktok_nhatot /
+# tiktok_vieclamtot that sit next to it are the brands' organic social
+# accounts — every row under them carries campaign='social_awo' and no spend —
+# and must not be counted as paid TikTok Ads, the same way GPT_CHANNELS
+# excludes the Zalo/web_to_app traffic clustered under the ChatGPT bot.
+TIKTOK_CHANNEL = 'tiktok'
+TIKTOK_CAMPAIGN_PREFIX = 'tiktok_growth_'
+
+# tiktok_growth_ alone is not enough. The prefix is the Growth team's naming
+# convention across ALL its TikTok spend, web included, and the web campaigns
+# are both real and expensive (tiktok_growth_pty_web_let_allcate_reach_1226 at
+# 8.7M VND, _web_let_traffic_1226 at 5.5M, both in December alone). This
+# section is App phase only. The convention puts the surface in its own
+# segment — tiktok_growth_pty_app_ios_... against tiktok_growth_pty_web_... —
+# so that segment is the filter. GPT gets away without one because its web
+# campaigns install nothing and fall to the zero-install drop below; TikTok's
+# do pick up incidental installs (11 on _web_let_traffic_1226), so that filter
+# would not catch them.
+TIKTOK_APP_SEGMENT = '_app_'
+
+
+def fetch_tiktok_camp_install():
+    """TikTok Ads install (and active days) from Airbridge.
+
+    Same split as ChatGPT Ads, for a different reason: there the platform
+    reports no conversions, here it is simply the house rule that every install
+    in this section comes from Airbridge rather than an ads manager (Duyen,
+    2026-08-18). Cost stays on the sheet, where it is typed in daily under the
+    TikTok_App_* accounts.
+
+    Returns (agg, daily) in fetch_camp_cost()'s shape with cost pinned to 0.0;
+    the caller adds the sheet's cost on top. See fetch_gpt_camp_install() for
+    what `daily` is for.
+    """
+    rows = run(f"""
+    SELECT event_date, campaign,
+           GREATEST(SUM(app_installs_metric),
+                    SUM(app_install_users_metric)) as install
+    FROM chotot_airbridge.airbridge_attributed_impression_raw
+    WHERE channel = '{TIKTOK_CHANNEL}'
+      AND STARTS_WITH(campaign, '{TIKTOK_CAMPAIGN_PREFIX}')
+      AND STRPOS(campaign, '{TIKTOK_APP_SEGMENT}') > 0
+      AND event_date >= '2026-01-01'
+    GROUP BY 1, 2
+    """)
+    agg, daily = {}, {}
+    for r in rows:
+        camp = str(r['campaign'])
+        d_date = to_date(r['event_date'])
+        m_date = d_date.replace(day=1)
+        e = agg.setdefault((m_date, camp), {
+            'cost': 0.0, 'install': 0.0, 'channel': 'TIK',
+            'vertical': _camp_vertical(camp), 'phases': {'install'},
+        })
+        e['install'] += float(r['install'] or 0)
+        daily.setdefault((m_date, camp), {})[d_date] = 0.0
+    dropped = [k for k, e in agg.items() if not e['install']]
+    for k in dropped:
+        del agg[k]
+        daily.pop(k, None)
+    print(f"  Airbridge (TikTok Ads): {len(rows)} rows -> "
+          f"{len(agg)} campaign-months, "
+          f"{sum(e['install'] for e in agg.values()):,.0f} installs"
+          + (f" ({len(dropped)} zero-install campaign-months skipped)"
+             if dropped else ""))
+    return agg, daily
+
+
+def merge_airbridge_install(sheet_agg, sheet_daily_cost, ab_agg, ab_daily):
+    """Fold an Airbridge-install-only feed into the sheet's cost map.
+
+    Used by the channels whose two halves come from different places (ChatGPT
+    Ads, TikTok Ads), so it merges additively instead of with update(): the
+    sheet rows (cost) are already in sheet_agg from fetch_camp_cost, and
+    Airbridge supplies the install. Overwriting install rather than adding to
+    it is deliberate — whatever sits in the sheet's install column for these
+    rows is a copy or a placeholder, not a second measurement to be summed.
+    """
+    for k, v in ab_agg.items():
+        e = sheet_agg.get(k)
+        if e is None:
+            sheet_agg[k] = v
+        else:
+            e['install'] = v['install']
+        # setdefault, not assignment: a day the sheet already costed keeps its
+        # cost, and a day Airbridge saw traffic but the sheet has not reached
+        # yet joins the fold window at zero.
+        d = sheet_daily_cost.setdefault(k, {})
+        for day in ab_daily.get(k, {}):
+            d.setdefault(day, 0.0)
+
+
 def _ret_date(s):
     """run_date in raw_retention — ISO in the rows seen, M/D/YYYY defensively."""
     s = (s or '').strip()
@@ -1307,32 +1413,22 @@ try:
     sheet_agg.update(apple_agg)
     sheet_daily_cost.update(apple_daily_cost)
 
-    # ChatGPT Ads is the one channel whose two halves come from different
-    # places, so it merges additively instead of with update(): the sheet rows
-    # (cost) are already in sheet_agg from fetch_camp_cost, and Airbridge
-    # supplies the install they cannot carry. Overwriting install rather than
-    # adding to it is deliberate — ChatGPT reports Conversions = 0, so whatever
-    # is in the sheet's install column for these rows is a placeholder, not a
-    # second measurement to be summed.
+    # ChatGPT Ads and TikTok Ads each come from two places — cost from the
+    # sheet, install from Airbridge — so they fold in additively rather than
+    # with update(). See merge_airbridge_install().
     gpt_agg, gpt_daily = fetch_gpt_camp_install()
-    for gp_k, gp_v in gpt_agg.items():
-        gp_e = sheet_agg.get(gp_k)
-        if gp_e is None:
-            sheet_agg[gp_k] = gp_v
-        else:
-            gp_e['install'] = gp_v['install']
-        # setdefault, not assignment: a day the sheet already costed keeps its
-        # cost, and a day Airbridge saw traffic but the sheet has not reached
-        # yet joins the fold window at zero.
-        gp_d = sheet_daily_cost.setdefault(gp_k, {})
-        for gp_day in gpt_daily.get(gp_k, {}):
-            gp_d.setdefault(gp_day, 0.0)
-    gpt_costed = sum(1 for (m, c), e in sheet_agg.items()
-                     if e['channel'] == 'GPT' and e['cost'] > 0)
-    if gpt_agg and not gpt_costed:
-        print("  ChatGPT Ads: installs found but NO cost — raw_total has no "
-              "gpt_growth_* rows yet, so CPI/Cost per new user stay blank "
-              "until the spend is entered.")
+    merge_airbridge_install(sheet_agg, sheet_daily_cost, gpt_agg, gpt_daily)
+    tik_agg, tik_daily = fetch_tiktok_camp_install()
+    merge_airbridge_install(sheet_agg, sheet_daily_cost, tik_agg, tik_daily)
+    for _ch, _ab_agg, _rows_hint in (
+            ('GPT', gpt_agg, 'gpt_growth_*'),
+            ('TIK', tik_agg, 'TikTok_App_* account')):
+        costed = sum(1 for (m, c), e in sheet_agg.items()
+                     if e['channel'] == _ch and e['cost'] > 0)
+        if _ab_agg and not costed:
+            print("  %s: installs found but NO cost — raw_total has no %s "
+                  "rows yet, so CPI/Cost per new user stay blank until the "
+                  "spend is entered." % (_ch, _rows_hint))
 
     names = sorted({c for _m, c in sheet_agg})
     in_list = ','.join(
